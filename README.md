@@ -28,6 +28,12 @@
 
 <br/>
 
+<br/>
+
+<a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml"><img src="https://img.shields.io/badge/%F0%9F%93%A9_Request_an_app-7C3AED?style=for-the-badge" alt="Request an app" /></a>
+&nbsp;
+<a href="#-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_See_my_work-0B1026?style=for-the-badge&logo=github&logoColor=C084FC" alt="See my work" /></a>
+
 <sub dir="ltr">Android developer building Arabic-first apps — Kotlin · Java · Material 3. Open to collaborations.</sub>
 
 <br/>
@@ -299,7 +305,7 @@
 
 | السؤال | الجواب |
 |:---|:---|
-| **كيف أطلب تطبيقاً؟** | أرسل الفكرة على البريد أو مجموعة الدعم، وستصلك خطة قصيرة قبل أي عمل — التفاصيل في [كيف نعمل معاً](#-كيف-نعمل-معاً). |
+| **كيف أطلب تطبيقاً؟** | املأ [نموذج طلب التطبيق](https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml) — سبعة حقول فقط، أو راسلني على البريد أو مجموعة الدعم. ستجد الخطوات في [كيف نعمل معاً](#-كيف-نعمل-معاً). |
 | **كيف أتأكد أن الملف سليم؟** | كل إصدار أندرويد مرفق بملف `SHA-256`؛ قارن قيمة الملف بعد التنزيل بالقيمة في صفحة الإصدار — إن تطابقت فالملف لم يُعدّل. |
 | **أين أتابع الإصدارات الجديدة؟** | [قناة التحديثات](https://t.me/SourceForging) أولاً، وصفحة Releases في كل مستودع ثانياً. |
 | **هل يمكن تعديل تطبيق ليس لي؟** | أدواتي تعمل على تطبيق **تملكه أو لديك إذن به** — الحقوق تبقى لأصحابها، وهذا شرط لا أتجاوزه. |

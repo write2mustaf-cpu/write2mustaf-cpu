@@ -1,0 +1,80 @@
+name: طلب تطبيق
+description: صف فكرتك في دقائق، وسيصلك رد بخطة ومدة قبل أي عمل.
+title: "[طلب تطبيق] "
+labels: ["app-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## أهلاً 👋
+        املأ الحقول التالية باختصار — لا تحتاج خبرة تقنية.
+        ستحصل على رد يتضمن: إمكانية التنفيذ، المدة المتوقعة، وما ستحصل عليه بالضبط.
+
+  - type: input
+    id: app-name
+    attributes:
+      label: اسم التطبيق أو فكرته في سطر
+      placeholder: "مثال: تطبيق لمتابعة مواعيد الصيدلية"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: ما المشكلة التي يحلّها؟
+      description: من سيستخدمه؟ وما الذي يفعله الآن بالطريقة الصعبة؟
+      placeholder: "يستخدمه أصحاب المتاجر الصغيرة... حالياً يسجلون المبيعات في دفتر."
+    validations:
+      required: true
+
+  - type: textarea
+    id: must-have
+    attributes:
+      label: أهم 3 ميزات في النسخة الأولى
+      placeholder: |
+        1. إضافة منتج وسعره
+        2. تسجيل عملية بيع
+        3. تقرير يومي بسيط
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: المنصة المطلوبة
+      options:
+        - أندرويد فقط
+        - أندرويد + نسخة سطح مكتب
+        - أداة سطر أوامر / سطح مكتب
+    validations:
+      required: true
+
+  - type: dropdown
+    id: design
+    attributes:
+      label: هل لديك تصميم أو شعار؟
+      options:
+        - لا، أحتاج تصميماً عربياً RTL
+        - لدي شعار فقط
+        - لدي تصميم كامل
+    validations:
+      required: true
+
+  - type: dropdown
+    id: timeline
+    attributes:
+      label: الوقت المتاح لديك
+      options:
+        - مستعجل (أقل من أسبوعين)
+        - عادي (أسبوعان إلى شهر)
+        - مرن
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: تأكيد
+      options:
+        - label: أؤكد أن التطبيق لي أو لدي إذن بتنفيذه، والحقوق تبقى لأصحابها.
+          required: true
