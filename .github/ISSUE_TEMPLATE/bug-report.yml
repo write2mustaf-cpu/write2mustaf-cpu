@@ -1,0 +1,46 @@
+name: بلاغ خطأ
+description: شيء لا يعمل كما يجب؟ صف الخطوات وسأصلحه.
+title: "[خطأ] "
+labels: ["bug"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: اسم التطبيق والإصدار
+      placeholder: "مثال: tahweel-pro v80.33"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: الجهاز ونظام أندرويد
+      placeholder: "مثال: Redmi Note 11 · Android 13"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: خطوات إعادة المشكلة
+      placeholder: |
+        1. افتح التطبيق
+        2. اضغط على ...
+        3. تظهر المشكلة
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: ما كان يجب أن يحدث؟
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: صور أو سجل الأخطاء (اختياري)
+      description: اسحب الصور هنا أو الصق أي رسالة خطأ.
+    validations:
+      required: false

@@ -48,7 +48,7 @@
 <div dir="rtl" align="right">
 
 **المحتويات:**
-[من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [كيف نعمل](#-كيف-نعمل-معاً) · [روابطي](#-روابطي) · [التقنيات](#-التقنيات-التي-أعمل-بها) · [بأدلة](#-مهارات-بأدلة) · [المشاريع](#-مشاريع-مختارة) · [المعرض](#-معرض-المشاريع) · [الثقة](#-الثقة-والشفافية) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [أسئلة](#-أسئلة-سريعة) · [English](#-in-english) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
+[من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [كيف نعمل](#-كيف-نعمل-معاً) · [روابطي](#-روابطي) · [التقنيات](#-التقنيات-التي-أعمل-بها) · [بأدلة](#-مهارات-بأدلة) · [المشاريع](#-مشاريع-مختارة) · [المعرض](#-معرض-المشاريع) · [الثقة](#-الثقة-والشفافية) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [أسئلة](#-أسئلة-سريعة) · [ساهم](#-ساهم-وادعم) · [English](#-in-english) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
 
 </div>
 
@@ -310,6 +310,40 @@
 | **كيف أتأكد أن الملف سليم؟** | كل إصدار أندرويد مرفق بملف `SHA-256`؛ قارن قيمة الملف بعد التنزيل بالقيمة في صفحة الإصدار — إن تطابقت فالملف لم يُعدّل. |
 | **أين أتابع الإصدارات الجديدة؟** | [قناة التحديثات](https://t.me/SourceForging) أولاً، وصفحة Releases في كل مستودع ثانياً. |
 | **هل يمكن تعديل تطبيق ليس لي؟** | أدواتي تعمل على تطبيق **تملكه أو لديك إذن به** — الحقوق تبقى لأصحابها، وهذا شرط لا أتجاوزه. |
+
+</div>
+
+---
+
+<!-- ============ ساهم ============ -->
+<div dir="rtl" align="right">
+
+## 🤝 ساهم وادعم
+
+مشاريعي مفتوحة المصدر: أي بلاغ خطأ أو اقتراح يجعلها أفضل. زر **❤ Sponsor** يظهر أعلى كل مستودع (مُعدّ في `FUNDING.yml`)، والدعم يتم عبر قنوات المجتمع.
+
+</div>
+
+<div align="center">
+
+<a href="https://t.me/+ZXt8aHvs5ok2ZjM0"><img src="https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F_Sponsor-EC4899?style=for-the-badge" alt="Sponsor" /></a>
+&nbsp;
+<a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=bug-report.yml"><img src="https://img.shields.io/badge/%F0%9F%90%9E_Report_a_bug-0B1026?style=for-the-badge" alt="Report a bug" /></a>
+&nbsp;
+<a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=feature-request.yml"><img src="https://img.shields.io/badge/%E2%9C%A8_Request_a_feature-7C3AED?style=for-the-badge" alt="Request a feature" /></a>
+&nbsp;
+<a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/%F0%9F%A4%9D_Contribute-A855F7?style=for-the-badge" alt="Contribute" /></a>
+
+</div>
+
+<div dir="rtl" align="right">
+
+| لو أردت… | افعل هذا |
+|:---|:---|
+| 💰 دعم استمرار التطوير | زر **Sponsor** في أعلى أي مستودع، أو [مجموعة الدعم](https://t.me/+ZXt8aHvs5ok2ZjM0) |
+| 🐞 الإبلاغ عن خلل | [نموذج البلاغ](https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=bug-report.yml) — 4 حقول فقط |
+| ✨ اقتراح ميزة | [نموذج الاقتراح](https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=feature-request.yml) |
+| 🛠️ إرسال تعديل برمجي | [دليل المساهمة](https://github.com/write2mustaf-cpu/write2mustaf-cpu/blob/main/CONTRIBUTING.md) |
 
 </div>
 

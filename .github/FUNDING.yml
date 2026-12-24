@@ -1,0 +1,6 @@
+# Adds the native ❤ Sponsor button to every repository header.
+# GitHub Sponsors is not enabled yet, so support runs through the community channels.
+# To switch to real sponsorships later: enable GitHub Sponsors, then replace the
+# lines below with `github: [write2mustaf-cpu]` (or add patreon / ko_fi usernames).
+
+custom: ["https://t.me/+ZXt8aHvs5ok2ZjM0", "https://t.me/SourceForging"]

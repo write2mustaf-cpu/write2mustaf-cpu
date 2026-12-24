@@ -1,0 +1,27 @@
+name: اقتراح ميزة
+description: فكرة تجعل التطبيق أفضل؟ اكتبها هنا.
+title: "[ميزة] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: التطبيق
+      placeholder: "مثال: tempmail-pro"
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: الميزة المقترحة
+      description: ماذا تريد أن تفعل؟ ولماذا تفيدك؟
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternative
+    attributes:
+      label: هل تجاوزتها بطريقة أخرى؟ (اختياري)
+    validations:
+      required: false
