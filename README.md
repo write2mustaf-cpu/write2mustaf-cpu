@@ -41,7 +41,7 @@
 <div dir="rtl" align="right">
 
 **المحتويات:**
-[من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [كيف نعمل](#-كيف-نعمل-معاً) · [روابطي](#-روابطي) · [التقنيات](#-التقنيات-التي-أعمل-بها) · [بأدلة](#-مهارات-بأدلة) · [المشاريع](#-مشاريع-مختارة) · [الثقة](#-الثقة-والشفافية) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [أسئلة](#-أسئلة-سريعة) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
+[من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [كيف نعمل](#-كيف-نعمل-معاً) · [روابطي](#-روابطي) · [التقنيات](#-التقنيات-التي-أعمل-بها) · [بأدلة](#-مهارات-بأدلة) · [المشاريع](#-مشاريع-مختارة) · [المعرض](#-معرض-المشاريع) · [الثقة](#-الثقة-والشفافية) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [أسئلة](#-أسئلة-سريعة) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
 
 </div>
 
@@ -200,6 +200,56 @@
 <a href="https://github.com/write2mustaf-cpu?tab=repositories">
   <img src="https://img.shields.io/badge/All%20Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" />
 </a>
+
+</div>
+
+---
+
+<!-- ============ المعرض ============ -->
+<div dir="rtl" align="right">
+
+## 🎨 معرض المشاريع
+
+اضغط أي بطاقة لتنتقل إلى المستودع — كل بطاقة بتصميم التطبيق نفسه.
+
+</div>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/write2mustaf-cpu/Sketchware-IA"><img src="./assets/social/webp/Sketchware-IA.webp" width="100%" alt="Sketchware-IA — استوديو بناء تطبيقات على الهاتف" /></a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/write2mustaf-cpu/tahweel-pro"><img src="./assets/social/webp/tahweel-pro.webp" width="100%" alt="tahweel-pro — تحويل الرصيد والوحدات" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/write2mustaf-cpu/ultragit-uploader"><img src="./assets/social/webp/ultragit-uploader.webp" width="100%" alt="ultragit-uploader — رفع الأرشيفات الكبيرة إلى GitHub" /></a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/write2mustaf-cpu/tempmail-pro"><img src="./assets/social/webp/tempmail-pro.webp" width="100%" alt="tempmail-pro — بريد مؤقت بلا إعلانات" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/write2mustaf-cpu/ControlPhone"><img src="./assets/social/webp/ControlPhone.webp" width="100%" alt="ControlPhone — تحكم بأجهزة أندرويد متعددة" /></a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/write2mustaf-cpu/app-modifier"><img src="./assets/social/webp/app-modifier.webp" width="100%" alt="app-modifier — استنساخ وتوقيع أي تطبيق" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/write2mustaf-cpu/injector-pro"><img src="./assets/social/webp/injector-pro.webp" width="100%" alt="injector-pro — حقن أدوات داخل تطبيقك" /></a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/write2mustaf-cpu/CodeAssist"><img src="./assets/social/webp/CodeAssist.webp" width="100%" alt="CodeAssist — بيئة تطوير أندرويد على أندرويد" /></a>
+</td>
+</tr>
+</table>
 
 </div>
 
