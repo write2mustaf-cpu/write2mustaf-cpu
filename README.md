@@ -41,7 +41,7 @@
 <div dir="rtl" align="right">
 
 **المحتويات:**
-[من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [كيف نعمل](#-كيف-نعمل-معاً) · [روابطي](#-روابطي) · [التقنيات](#-التقنيات-التي-أعمل-بها) · [بأدلة](#-مهارات-بأدلة) · [المشاريع](#-مشاريع-مختارة) · [المعرض](#-معرض-المشاريع) · [الثقة](#-الثقة-والشفافية) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [أسئلة](#-أسئلة-سريعة) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
+[من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [كيف نعمل](#-كيف-نعمل-معاً) · [روابطي](#-روابطي) · [التقنيات](#-التقنيات-التي-أعمل-بها) · [بأدلة](#-مهارات-بأدلة) · [المشاريع](#-مشاريع-مختارة) · [المعرض](#-معرض-المشاريع) · [الثقة](#-الثقة-والشفافية) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [أسئلة](#-أسئلة-سريعة) · [English](#-in-english) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
 
 </div>
 
@@ -322,6 +322,24 @@
 
 </div>
 
+---
+
+<!-- ============ English ============ -->
+<div dir="ltr" align="left">
+
+## 🌍 In English
+
+**Mustafa Abu Muhammad** — Android developer building Arabic-first apps.
+
+I design and ship production Android apps end to end: Kotlin/Java, Material 3, proper RTL layout, signed release APKs, and automated releases on GitHub. My tools focus on APK workflows — cloning, re-signing, and injecting into apps you own.
+
+- **Shipped:** 8 apps · 334 releases · 2,600+ downloads
+- **Stack:** Kotlin · Java · Android SDK · Material 3 · Room/SQLite · REST · GitHub Actions
+- **Selected work:** [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) (Android IDE) · [tahweel-pro](https://github.com/write2mustaf-cpu/tahweel-pro) (telecom) · [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) (large-asset uploader) · [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro)
+- **Integrity:** every Android release ships a `SHA-256` checksum.
+- **Contact:** [mwings740@gmail.com](mailto:mwings740@gmail.com) · [Telegram](https://t.me/SourceForging)
+
+</div>
 ---
 
 <!-- ============ التواصل ============ -->
