@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://write2mustaf-cpu.github.io/write2mustaf-cpu/sitemap.xml

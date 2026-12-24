@@ -7,7 +7,18 @@
 <meta name="description" content="مصطفى أبو محمد · مطور تطبيقات أندرويد — أصنع تطبيقات قوية وأدوات ذكية بواجهات عربية أنيقة. Kotlin · Java · Material 3." />
 <meta property="og:title" content="مصطفى أبو محمد — مطور تطبيقات أندرويد" />
 <meta property="og:description" content="تطبيقات وأدوات أندرويد عربية أولاً: APK Studio، تحويل برو، بريد مؤقت برو، وأكثر." />
-<meta property="og:image" content="./assets/banner.png" />
+<meta property="og:image" content="https://write2mustaf-cpu.github.io/write2mustaf-cpu/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="مصطفى أبو محمد — مطور تطبيقات أندرويد" />
+<meta property="og:url" content="https://write2mustaf-cpu.github.io/write2mustaf-cpu/" />
+<meta property="og:type" content="profile" />
+<meta property="og:locale" content="ar_AR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="مصطفى أبو محمد — مطور تطبيقات أندرويد" />
+<meta name="twitter:description" content="تطبيقات وأدوات أندرويد عربية أولاً — Kotlin · Java · Material 3." />
+<meta name="twitter:image" content="https://write2mustaf-cpu.github.io/write2mustaf-cpu/assets/og.png" />
+<link rel="canonical" href="https://write2mustaf-cpu.github.io/write2mustaf-cpu/" />
 <meta name="theme-color" content="#0B1026" />
 <link rel="icon" href="./assets/logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -91,6 +102,16 @@
   .link:hover{background:rgba(124,58,237,.14); border-color:rgba(168,85,247,.6)}
   .link small{display:block; color:var(--muted); font-size:12.5px}
   footer{border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:13.5px; text-align:center}
+
+  .chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:8px}
+  .chip{font-size:13.5px; padding:6px 16px; border-radius:999px; color:#E4D8FF;
+    background:linear-gradient(180deg,rgba(124,58,237,.22),rgba(59,130,246,.12));
+    border:1px solid rgba(168,85,247,.35); transition:.16s}
+  .chip:hover{transform:translateY(-2px); border-color:rgba(192,132,252,.8)}
+
+  .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease}
+  .reveal.in{opacity:1; transform:none}
+  @media (prefers-reduced-motion:reduce){ .reveal{opacity:1; transform:none; transition:none} }
 </style>
 </head>
 <body>
@@ -134,6 +155,19 @@
       <div class="card stat"><b>RTL</b><span>عربية أولاً في كل واجهة</span></div>
       <div class="card stat"><b>24/7</b><span>دعم وتحديثات مستمرة</span></div>
     </div>
+
+    <section id="stack" style="padding-bottom:0">
+      <div class="kicker">أدواتي</div>
+      <h2>🧰 التقنيات التي أعمل بها</h2>
+      <div class="chips">
+        <span class="chip">Android SDK</span><span class="chip">Kotlin</span><span class="chip">Java</span>
+        <span class="chip">Jetpack Compose</span><span class="chip">Material 3</span><span class="chip">XML</span>
+        <span class="chip">Gradle</span><span class="chip">Room</span><span class="chip">Firebase</span>
+        <span class="chip">REST APIs</span><span class="chip">Coroutines</span><span class="chip">Git</span>
+        <span class="chip">GitHub Actions</span><span class="chip">ADB</span><span class="chip">APK Signing</span>
+        <span class="chip">RTL · العربية</span>
+      </div>
+    </section>
   </div>
 
   <section id="services">
@@ -221,5 +255,21 @@
   <div class="wrap">مصطفى أبو محمد · مطور تطبيقات — صُنع بـ ❤️ وقهوة ☕</div>
 </footer>
 
+<script>
+  (function () {
+    var els = document.querySelectorAll('.card, .link, section h2');
+    if (!('IntersectionObserver' in window)) return;
+    els.forEach(function (el, i) {
+      el.classList.add('reveal');
+      el.style.transitionDelay = Math.min(i % 6, 5) * 60 + 'ms';
+    });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: .12 });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+</script>
 </body>
 </html>
