@@ -81,12 +81,34 @@ def check_links(text):
     notes.append(f"external links checked: {len(urls)}")
 
 
+AR_RULES = [
+    (re.compile(r"\u060C(?=\S)"), "Arabic comma without a following space"),
+    (re.compile(r"\s[\u060C\u061F]"), "space before an Arabic comma/question mark"),
+    (re.compile(r"[\u0600-\u06FF]\s*\?"), "Latin '?' after Arabic text"),
+    (re.compile(r"[\u0600-\u06FF]\s*,"), "Latin ',' after Arabic text"),
+]
+
+
+def check_arabic(text):
+    clean = re.sub(r"```.*?```", "", text, flags=re.S)
+    clean = re.sub(r"<[^>]+>", "", clean)
+    clean = re.sub(r"https?://\S+", "", clean)
+    hits = 0
+    for i, line in enumerate(clean.split("\n"), 1):
+        for rx, msg in AR_RULES:
+            if rx.search(line):
+                errors.append(f"Arabic typography (line ~{i}): {msg} — {line.strip()[:60]}")
+                hits += 1
+    notes.append(f"Arabic typography: {hits} issue(s)")
+
+
 def main():
     text = read()
     check_tags(text)
     check_local_assets(text)
     check_anchors(text)
     check_links(text)
+    check_arabic(text)
 
     for n in notes:
         print("·", n)
