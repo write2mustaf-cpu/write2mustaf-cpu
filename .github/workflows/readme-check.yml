@@ -1,0 +1,25 @@
+name: readme-check
+
+on:
+  push:
+    branches: [main]
+    paths: ["README.md", "tools/check_readme.py"]
+  pull_request:
+    paths: ["README.md", "tools/check_readme.py"]
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links, anchors, tags and assets
+        run: python3 tools/check_readme.py
