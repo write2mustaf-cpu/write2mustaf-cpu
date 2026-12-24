@@ -137,6 +137,22 @@
 
 ---
 
+<!-- ============ الخدمات ============ -->
+<div dir="rtl" align="right">
+
+## 💼 ماذا أستطيع أن أبني لك؟
+
+| الخدمة | التفاصيل |
+|:---|:---|
+| 🚀 **تطبيق أندرويد كامل** | من الفكرة إلى ملف APK موقّع جاهز للنشر — واجهة عربية RTL وMaterial 3 وخطوط مريحة |
+| 🧰 **أدوات APK متقدمة** | استنساخ وإعادة بناء وتوقيع، حقن أدوات داخل تطبيق تملكه، أتمتة النشر والتحديث |
+| 🤖 **بوتات تلجرام** | بوتات دعم فني عربية تعمل 24/7 مع قواعد بيانات وتكامل APIs |
+| 🎨 **واجهات عربية أنيقة** | تصميم وتطبيق RTL احترافي، تحويل واجهات إنجليزية إلى عربية سليمة |
+
+</div>
+
+---
+
 <!-- ============ الإحصائيات ============ -->
 <div align="center">
 
@@ -151,7 +167,13 @@
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=write2mustaf-cpu&theme=2077" alt="Profile details" width="98%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=write2mustaf-cpu&theme=2077" alt="Profile details" width="98%" /><br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
+  <img alt="رسم مساهماتي المتحرك" src="./assets/snake.svg" width="98%" />
+</picture>
 
 </div>
 
