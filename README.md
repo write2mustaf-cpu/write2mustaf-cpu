@@ -16,6 +16,7 @@
 <h3 dir="rtl">🔥 أبني تطبيقات قوية</h3>
 
 <img src="https://komarev.com/ghpvc/?username=write2mustaf-cpu&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/badge/Open_for_new_projects-22C55E?style=for-the-badge" alt="Open for new projects" />
 
 <br/><br/>
 
