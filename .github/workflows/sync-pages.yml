@@ -31,6 +31,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/gen_stats_card.py
 
+      - name: Regenerate latest-releases card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/gen_latest_card.py
+
       - name: Regenerate downloads page
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -40,8 +45,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain p brand.html downloads.html sitemap.xml assets/stats-card.png)" ]; then
-            git add p brand.html downloads.html sitemap.xml assets/stats-card.png
+          if [ -n "$(git status --porcelain p brand.html downloads.html sitemap.xml assets/stats-card.png assets/latest-card.png)" ]; then
+            git add p brand.html downloads.html sitemap.xml assets/stats-card.png assets/latest-card.png
             git commit -m "chore(pages): sync project pages from repositories"
             git push
           else

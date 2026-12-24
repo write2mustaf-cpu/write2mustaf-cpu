@@ -205,6 +205,14 @@
 
 ---
 
+<div align="center">
+
+<img src="./assets/latest-card.png" width="100%" alt="آخر الإصدارات: tempmail-pro · injector-pro · ultragit-uploader · tahweel-pro" />
+
+</div>
+
+---
+
 <!-- ============ المعرض ============ -->
 <div dir="rtl" align="right">
 
