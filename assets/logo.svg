@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A0E27"/>
+      <stop offset="0.55" stop-color="#120F35"/>
+      <stop offset="1" stop-color="#1B1046"/>
+    </linearGradient>
+    <radialGradient id="glowP" cx="0" cy="0" r="1" gradientTransform="translate(790 250) scale(430)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="translate(250 800) scale(400)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="phone" x1="322" y1="232" x2="702" y2="792" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C084FC"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="code" x1="430" y1="450" x2="600" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9D5FF"/>
+      <stop offset="0.5" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="120" y1="120" x2="904" y2="904" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0.15"/>
+    </linearGradient>
+    <pattern id="dots" width="48" height="48" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#8B5CF6" opacity="0.13"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="16" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="228" fill="url(#dots)"/>
+  <rect width="1024" height="1024" rx="228" fill="url(#glowP)"/>
+  <rect width="1024" height="1024" rx="228" fill="url(#glowB)"/>
+
+  <circle cx="512" cy="512" r="404" stroke="url(#ring)" stroke-width="2" opacity="0.9"/>
+  <circle cx="512" cy="512" r="352" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="4 14"/>
+
+  <g filter="url(#soft)" opacity="0.75">
+    <rect x="322" y="232" width="380" height="560" rx="82" stroke="#8B5CF6" stroke-width="34"/>
+  </g>
+
+  <rect x="322" y="232" width="380" height="560" rx="82" stroke="url(#phone)" stroke-width="22"/>
+  <rect x="360" y="270" width="304" height="484" rx="44" fill="#0B0F2A" fill-opacity="0.72"/>
+  <rect x="360" y="270" width="304" height="484" rx="44" stroke="#A855F7" stroke-opacity="0.35" stroke-width="2"/>
+
+  <rect x="462" y="252" width="100" height="18" rx="9" fill="#8B5CF6" fill-opacity="0.85"/>
+  <rect x="478" y="726" width="68" height="8" rx="4" fill="#A855F7" fill-opacity="0.55"/>
+
+  <g filter="url(#glow)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M478 466 L424 512 L478 558" stroke="url(#code)" stroke-width="30"/>
+    <path d="M546 466 L600 512 L546 558" stroke="url(#code)" stroke-width="30"/>
+    <path d="M534 448 L490 576" stroke="url(#code)" stroke-width="26" opacity="0.9"/>
+  </g>
+
+  <circle cx="404" cy="330" r="10" fill="#60A5FA" opacity="0.9"/>
+  <circle cx="620" cy="694" r="10" fill="#C084FC" opacity="0.9"/>
+</svg>
