@@ -10,9 +10,7 @@
 
 <br/>
 
-<a href="https://t.me/SourceForging">
-  <img src="https://img.shields.io/badge/Status-%F0%9F%94%A5%20%D8%A3%D8%A8%D9%86%D9%8A%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%20%D9%82%D9%88%D9%8A%D8%A9-7C3AED?style=for-the-badge&labelColor=0B1026" alt="الحالة" />
-</a>
+<h3 dir="rtl">🔥 أبني تطبيقات قوية</h3>
 
 <img src="https://komarev.com/ghpvc/?username=write2mustaf-cpu&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile views" />
 
