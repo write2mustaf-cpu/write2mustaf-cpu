@@ -21,6 +21,7 @@
 <a href="https://www.java.com"><img src="https://img.shields.io/badge/Java-0B1026?style=for-the-badge&logo=openjdk&logoColor=F89820" alt="Java" /></a>
 <a href="https://m3.material.io"><img src="https://img.shields.io/badge/Material%203-0B1026?style=for-the-badge&logo=materialdesign&logoColor=A855F7" alt="Material 3" /></a>
 <a href="mailto:mwings740@gmail.com"><img src="https://img.shields.io/badge/Email-0B1026?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="https://write2mustaf-cpu.github.io/write2mustaf-cpu/"><img src="https://img.shields.io/badge/Website-0B1026?style=for-the-badge&logo=googlechrome&logoColor=C084FC" alt="Website" /></a>
 
 </div>
 
@@ -80,6 +81,7 @@
 | 💬 **الدعم والتواصل** | مجموعة الدعم الفني والاستفسارات | [t.me/+ZXt8aHvs5ok2ZjM0](https://t.me/+ZXt8aHvs5ok2ZjM0) |
 | 👍 **فيسبوك** | صفحتي على فيسبوك | [facebook.com/share/1DuqpyXuTa](https://www.facebook.com/share/1DuqpyXuTa/) |
 | 📧 **البريد العام** | للتواصل الرسمي والتعاون | [mwings740@gmail.com](mailto:mwings740@gmail.com) |
+| 🌐 **الموقع الشخصي** | صفحة أعمالي الكاملة بهوية موحّدة | [write2mustaf-cpu.github.io](https://write2mustaf-cpu.github.io/write2mustaf-cpu/) |
 
 </div>
 
