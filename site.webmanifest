@@ -1,0 +1,16 @@
+{
+  "name": "مصطفى أبو محمد — مطور تطبيقات أندرويد",
+  "short_name": "مصطفى أبو محمد",
+  "description": "مطور أندرويد — تطبيقات وأدوات عربية أولاً.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070A1C",
+  "theme_color": "#0B1026",
+  "icons": [
+    { "src": "./assets/logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/logo.png", "sizes": "1024x1024", "type": "image/png", "purpose": "maskable" }
+  ]
+}
