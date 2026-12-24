@@ -32,14 +32,7 @@
 
 <br/>
 
-<table>
-<tr>
-<td align="center" width="25%">📦<br/><b>11</b><br/><sub>مستودعاً</sub></td>
-<td align="center" width="25%">📱<br/><b>8</b><br/><sub>تطبيقات بإصدارات</sub></td>
-<td align="center" width="25%">⬇️<br/><b>+2,600</b><br/><sub>تنزيل</sub></td>
-<td align="center" width="25%">🖥️<br/><b>3</b><br/><sub>منصات</sub></td>
-</tr>
-</table>
+<img src="./assets/stats-card.png" width="100%" alt="2,677 تنزيلاً · 334 إصداراً منشوراً · 9 مستودعات · 7 لغات برمجية" />
 
 </div>
 
