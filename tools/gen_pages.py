@@ -310,7 +310,7 @@ for slug, emoji, tech, blurb in REPOS:
 
 BASE = "https://write2mustaf-cpu.github.io/write2mustaf-cpu/"
 today = datetime.date.today().isoformat()
-urls = [""] + [f"p/{slug}.html" for slug, *_ in REPOS]
+urls = [""] + [f"p/{slug}.html" for slug, *_ in REPOS] + ["brand.html"]
 body = "".join(
     f"  <url>\n    <loc>{BASE}{u}</loc>\n    <lastmod>{today}</lastmod>\n"
     f"    <changefreq>monthly</changefreq>\n    <priority>{'1.0' if not u else '0.8'}</priority>\n  </url>\n"

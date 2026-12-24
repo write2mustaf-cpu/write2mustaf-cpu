@@ -23,12 +23,15 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/gen_pages.py
 
+      - name: Regenerate brand kit page
+        run: pip install --quiet pillow && python3 tools/gen_brand.py
+
       - name: Commit changes if any
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain p)" ]; then
-            git add p
+          if [ -n "$(git status --porcelain p brand.html sitemap.xml)" ]; then
+            git add p brand.html sitemap.xml
             git commit -m "chore(pages): sync project pages from repositories"
             git push
           else
