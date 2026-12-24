@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>مصطفى أبو محمد — مطور تطبيقات أندرويد</title>
+<meta name="description" content="مصطفى أبو محمد · مطور تطبيقات أندرويد — أصنع تطبيقات قوية وأدوات ذكية بواجهات عربية أنيقة. Kotlin · Java · Material 3." />
+<meta property="og:title" content="مصطفى أبو محمد — مطور تطبيقات أندرويد" />
+<meta property="og:description" content="تطبيقات وأدوات أندرويد عربية أولاً: APK Studio، تحويل برو، بريد مؤقت برو، وأكثر." />
+<meta property="og:image" content="./assets/banner.png" />
+<meta name="theme-color" content="#0B1026" />
+<link rel="icon" href="./assets/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#070A1C; --navy-2:#0B1026; --card:#101529; --line:rgba(139,92,246,.22);
+    --purple:#7C3AED; --purple-2:#A855F7; --purple-3:#C084FC; --blue:#3B82F6;
+    --text:#E7EAF3; --muted:#9AA3BF;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+    background:var(--navy); color:var(--text); line-height:1.8; overflow-x:hidden;
+  }
+  body::before{
+    content:""; position:fixed; inset:-20% -10% auto -10%; height:90vh; z-index:-1;
+    background:
+      radial-gradient(45% 45% at 80% 10%, rgba(168,85,247,.35), transparent 70%),
+      radial-gradient(40% 40% at 10% 30%, rgba(59,130,246,.25), transparent 70%);
+    filter:blur(20px);
+  }
+  body::after{
+    content:""; position:fixed; inset:0; z-index:-1; opacity:.35;
+    background-image:radial-gradient(rgba(139,92,246,.22) 1px, transparent 1px);
+    background-size:44px 44px;
+  }
+  a{color:inherit; text-decoration:none}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 22px}
+  header{position:sticky; top:0; z-index:5; backdrop-filter:blur(14px);
+    background:rgba(7,10,28,.72); border-bottom:1px solid var(--line)}
+  header .wrap{display:flex; align-items:center; gap:18px; height:68px}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:800}
+  .brand img{width:34px; height:34px; border-radius:9px}
+  nav{margin-inline-start:auto; display:flex; gap:20px; font-size:14.5px; color:var(--muted)}
+  nav a:hover{color:var(--purple-3)}
+  @media (max-width:720px){ nav{display:none} }
+
+  .hero{display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:center; padding:74px 0 50px}
+  @media (max-width:860px){ .hero{grid-template-columns:1fr; text-align:center; padding-top:50px} .hero .logo{order:-1} }
+  .pill{display:inline-flex; align-items:center; gap:8px; font-size:14px; padding:6px 14px; border-radius:999px;
+    background:rgba(124,58,237,.16); border:1px solid rgba(168,85,247,.45); color:#EBD9FF}
+  .dot{width:8px;height:8px;border-radius:50%;background:#FB923C; box-shadow:0 0 12px #FB923C}
+  h1{font-size:clamp(34px,5.2vw,56px); line-height:1.25; margin:18px 0 10px; font-weight:800}
+  h1 span{background:linear-gradient(90deg,var(--purple-3),var(--blue)); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .lead{color:var(--muted); font-size:17px; max-width:56ch; margin:0 auto}
+  .cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:26px}
+  @media (max-width:860px){ .cta{justify-content:center} }
+  .btn{display:inline-flex; align-items:center; gap:8px; padding:12px 22px; border-radius:14px; font-weight:600; font-size:15px;
+    border:1px solid transparent; transition:.18s transform,.18s box-shadow}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:linear-gradient(120deg,var(--purple),var(--blue)); box-shadow:0 12px 30px -12px rgba(124,58,237,.9)}
+  .btn-ghost{background:rgba(255,255,255,.04); border-color:var(--line); color:var(--text)}
+  .logo{display:flex; justify-content:center}
+  .logo img{width:min(320px,74vw); border-radius:34px; box-shadow:0 30px 70px -30px rgba(124,58,237,.85)}
+
+  section{padding:52px 0}
+  .kicker{color:var(--purple-3); font-size:14px; font-weight:700; letter-spacing:.4px}
+  h2{font-size:clamp(24px,3.4vw,34px); margin:6px 0 22px; font-weight:800}
+  .grid{display:grid; gap:16px}
+  .g4{grid-template-columns:repeat(4,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+  @media (max-width:900px){ .g4,.g3{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:620px){ .g4,.g3,.g2{grid-template-columns:1fr} }
+  .card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
+    border:1px solid var(--line); border-radius:18px; padding:20px; transition:.18s}
+  .card:hover{border-color:rgba(168,85,247,.6); transform:translateY(-3px); box-shadow:0 18px 40px -24px rgba(124,58,237,.8)}
+  .card h3{margin:10px 0 6px; font-size:17px}
+  .card p{margin:0; color:var(--muted); font-size:14.5px}
+  .ico{font-size:22px}
+  .stat{text-align:center}
+  .stat b{display:block; font-size:30px; background:linear-gradient(90deg,var(--purple-3),var(--blue));
+    -webkit-background-clip:text; background-clip:text; color:transparent}
+  .stat span{color:var(--muted); font-size:13.5px}
+  .tag{display:inline-block; font-size:12.5px; color:#D8C7FF; background:rgba(124,58,237,.15);
+    border:1px solid rgba(168,85,247,.3); padding:2px 10px; border-radius:999px; margin-top:12px}
+  .links{display:flex; gap:12px; flex-wrap:wrap}
+  .link{flex:1 1 200px; display:flex; align-items:center; gap:12px; padding:16px 18px; border-radius:16px;
+    background:rgba(255,255,255,.04); border:1px solid var(--line); transition:.18s}
+  .link:hover{background:rgba(124,58,237,.14); border-color:rgba(168,85,247,.6)}
+  .link small{display:block; color:var(--muted); font-size:12.5px}
+  footer{border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:13.5px; text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="./assets/logo.png" alt="الشعار" /> مصطفى أبو محمد</a>
+    <nav>
+      <a href="#services">الخدمات</a>
+      <a href="#projects">المشاريع</a>
+      <a href="#links">روابطي</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <span class="pill"><span class="dot"></span> أبني تطبيقات قوية</span>
+        <h1>مطور تطبيقات <span>أندرويد</span></h1>
+        <p class="lead">
+          👨‍💻 مطور أندرويد محترف | أصنع تطبيقات قوية وأدوات ذكية 🤖 بواجهات عربية أنيقة ✨
+          أحوّل فكرتك إلى تطبيق حقيقي 🚀📱
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://t.me/SourceForging">📢 قناة التحديثات</a>
+          <a class="btn btn-ghost" href="mailto:mwings740@gmail.com">✉️ راسلني</a>
+          <a class="btn btn-ghost" href="https://github.com/write2mustaf-cpu">GitHub</a>
+        </div>
+      </div>
+      <div class="logo"><img src="./assets/logo.png" alt="شعار المطور" /></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="grid g4">
+      <div class="card stat"><b>+10</b><span>مشروع منشور</span></div>
+      <div class="card stat"><b>Kotlin · Java</b><span>تطوير أصلي Native</span></div>
+      <div class="card stat"><b>RTL</b><span>عربية أولاً في كل واجهة</span></div>
+      <div class="card stat"><b>24/7</b><span>دعم وتحديثات مستمرة</span></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="kicker">ماذا أقدّم</div>
+      <h2>💼 ماذا أستطيع أن أبني لك؟</h2>
+      <div class="grid g2">
+        <div class="card"><div class="ico">🚀</div><h3>تطبيق أندرويد كامل</h3><p>من الفكرة إلى ملف APK موقّع جاهز للنشر — واجهة عربية RTL وMaterial 3 وخطوط مريحة.</p></div>
+        <div class="card"><div class="ico">🧰</div><h3>أدوات APK متقدمة</h3><p>استنساخ وإعادة بناء وتوقيع، حقن أدوات داخل تطبيق تملكه، أتمتة النشر والتحديث.</p></div>
+        <div class="card"><div class="ico">🤖</div><h3>بوتات تلجرام</h3><p>بوتات دعم فني عربية تعمل 24/7 مع قواعد بيانات وتكامل APIs.</p></div>
+        <div class="card"><div class="ico">🎨</div><h3>واجهات عربية أنيقة</h3><p>تصميم وتطبيق RTL احترافي، وتحويل واجهات إنجليزية إلى عربية سليمة.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="kicker">أعمالي</div>
+      <h2>🚀 مشاريع مختارة</h2>
+      <div class="grid g3">
+        <a class="card" href="https://github.com/write2mustaf-cpu/app-modifier">
+          <div class="ico">📦</div><h3>app-modifier</h3>
+          <p>استنساخ أي تطبيق مثبّت وإعادة تسميته وتوقيعه، مع شاشات بداية وأكواد تنشيط.</p>
+          <span class="tag">Android · Java</span></a>
+        <a class="card" href="https://github.com/write2mustaf-cpu/injector-pro">
+          <div class="ico">💉</div><h3>Injection Pro</h3>
+          <p>حاقن برو — استوديو محلي لحقن دايلوك أو زر عائم داخل تطبيق تملكه، ثم إعادة البناء والتوقيع.</p>
+          <span class="tag">Android · Kotlin</span></a>
+        <a class="card" href="https://github.com/write2mustaf-cpu/tempmail-pro">
+          <div class="ico">📧</div><h3>Temp Mail Pro</h3>
+          <p>بريد مؤقت برو — صندوق بريد مؤقّت مفتوح المصدر، بلا إعلانات ولا متتبّعات.</p>
+          <span class="tag">Kotlin · Material 3</span></a>
+        <a class="card" href="https://github.com/write2mustaf-cpu/tahweel-pro">
+          <div class="ico">💳</div><h3>تحويل برو</h3>
+          <p>تحويل الرصيد والوحدات والفواتير والكاش لشبكتي MTN وسيريتل.</p>
+          <span class="tag">Android · Java</span></a>
+        <a class="card" href="https://github.com/write2mustaf-cpu/ultragit-uploader">
+          <div class="ico">⬆️</div><h3>UltraGit Uploader</h3>
+          <p>رفع الأرشيفات الكبيرة إلى GitHub Releases مع استكمال حقيقي وSHA-256.</p>
+          <span class="tag">Kotlin · REST</span></a>
+        <a class="card" href="https://github.com/write2mustaf-cpu/ControlPhone">
+          <div class="ico">🎛️</div><h3>ControlPhone</h3>
+          <p>مركز تحكم لأجهزة أندرويد متعددة: شاشة حية، تحكم جماعي، أدوات ADB.</p>
+          <span class="tag">Android · scrcpy</span></a>
+        <a class="card" href="https://github.com/write2mustaf-cpu/Sketchware-IA">
+          <div class="ico">🧩</div><h3>Sketchware IA</h3>
+          <p>استوديو بناء تطبيقات على الهاتف: بلوكات مرئية، Java/Kotlin، ومساعد AI.</p>
+          <span class="tag">Android IDE</span></a>
+        <a class="card" href="https://github.com/write2mustaf-cpu/CodeAssist">
+          <div class="ico">🛠️</div><h3>CodeAssist</h3>
+          <p>بيئة تطوير متكاملة لبناء تطبيقات أندرويد على أندرويد.</p>
+          <span class="tag">Android IDE</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="links">
+    <div class="wrap">
+      <div class="kicker">ابقَ على تواصل</div>
+      <h2>🔗 روابطي</h2>
+      <div class="links">
+        <a class="link" href="https://t.me/SourceForging">📢<span>التحديثات<small>كل جديد عن التطبيقات والإصدارات</small></span></a>
+        <a class="link" href="https://t.me/+SiOMr4JAU8thZDFk">📣<span>القناة<small>قناة المصدر والنقاشات العامة</small></span></a>
+        <a class="link" href="https://t.me/+ZXt8aHvs5ok2ZjM0">💬<span>الدعم والتواصل<small>مجموعة الدعم الفني والاستفسارات</small></span></a>
+        <a class="link" href="https://www.facebook.com/share/1DuqpyXuTa/">👍<span>فيسبوك<small>صفحتي على فيسبوك</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="card" style="text-align:center; padding:38px 22px">
+        <h2 style="margin-top:0">📬 عندك فكرة تطبيق؟</h2>
+        <p class="lead">أرسل التفاصيل، وسأخبرك بالخطوات والوقت المتوقع — حوّل فكرتك إلى تطبيق حقيقي 🚀</p>
+        <div class="cta" style="justify-content:center">
+          <a class="btn btn-primary" href="mailto:mwings740@gmail.com">✉️ mwings740@gmail.com</a>
+          <a class="btn btn-ghost" href="https://t.me/+ZXt8aHvs5ok2ZjM0">💬 مجموعة الدعم</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">مصطفى أبو محمد · مطور تطبيقات — صُنع بـ ❤️ وقهوة ☕</div>
+</footer>
+
+</body>
+</html>
