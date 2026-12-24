@@ -26,6 +26,19 @@
 <a href="mailto:mwings740@gmail.com"><img src="https://img.shields.io/badge/Email-0B1026?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 <a href="https://write2mustaf-cpu.github.io/write2mustaf-cpu/"><img src="https://img.shields.io/badge/Website-0B1026?style=for-the-badge&logo=googlechrome&logoColor=C084FC" alt="Website" /></a>
 
+<br/>
+
+<sub dir="ltr">Android developer building Arabic-first apps — Kotlin · Java · Material 3. Open to collaborations.</sub>
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+**المحتويات:**
+[من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [روابطي](#-روابطي) · [التقنيات](#️-التقنيات-التي-أعمل-بها) · [المشاريع](#-مشاريع-مختارة) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
+
 </div>
 
 ---
@@ -42,11 +55,18 @@
 
 </div>
 
-<div align="center">
+---
 
-| 🔥 أبني تطبيقات قوية | 🎯 التركيز | 🌍 اللغة |
-|:---:|:---:|:---:|
-| تطبيقات وأدوات أندرويد حقيقية تعمل كل يوم | واجهات عربية أنيقة وتجربة استخدام سلسة | العربية أولاً، مع دعم كامل للإنجليزية |
+<!-- ============ لماذا أنا ============ -->
+<div dir="rtl" align="right">
+
+## 🎯 لماذا أنا
+
+| ما يميّزني | التفصيل |
+|:---|:---|
+| **من الفكرة إلى APK** | لا أسلّم «كوداً» فقط — أسلّم تطبيقاً موقّعاً قابلاً للتثبيت مع تحديثات وإصدارات منظّمة |
+| **عربية أولاً، لا ترجمة** | الواجهة تُصمَّم RTL من الأساس: اتجاه، خطوط، وأيقونات متماثلة — لا نصوص مقلوبة |
+| **أدوات APK متقدمة** | استنساخ وإعادة بناء وتوقيع، وحقن أدوات داخل تطبيق تملكه، وأتمتة الرفع والنشر |
 
 </div>
 
@@ -119,16 +139,18 @@
 
 ## 🚀 مشاريع مختارة
 
-| المشروع | الوصف | التقنية |
-|:---|:---|:---|
-| **[app-modifier](https://github.com/write2mustaf-cpu/app-modifier)** | استنساخ أي تطبيق مثبّت وإعادة تسميته وتوقيعه، مع شاشات بداية وأكواد تنشيط وإعلانات | Android · Java |
-| **[injector-pro](https://github.com/write2mustaf-cpu/injector-pro)** | حاقن برو — استوديو أندرويد محلي لحقن دايلوك أو زر عائم داخل تطبيق تملكه، ثم إعادة البناء والتوقيع والتثبيت | Android · Kotlin |
-| **[tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro)** | بريد مؤقت برو — صندوق بريد مؤقّت مفتوح المصدر، بلا إعلانات ولا متتبّعات | Kotlin · Material 3 |
-| **[tahweel-pro](https://github.com/write2mustaf-cpu/tahweel-pro)** | تحويل برو — تحويل الرصيد والوحدات والفواتير والكاش لشبكتي MTN وسيريتل | Android · Java |
-| **[ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader)** | رفع الأرشيفات الكبيرة (ZIP/7z/APK/ISO) إلى GitHub Releases مع استكمال حقيقي وSHA-256 | Kotlin · REST |
-| **[ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone)** | مركز تحكم لأجهزة أندرويد متعددة: شاشة حية، تحكم جماعي، أدوات ADB | Android · scrcpy |
-| **[Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA)** | استوديو بناء تطبيقات أندرويد على الهاتف: بلوكات مرئية، Java/Kotlin، مساعد AI | Android IDE |
-| **[CodeAssist](https://github.com/write2mustaf-cpu/CodeAssist)** | بيئة تطوير متكاملة لبناء تطبيقات أندرويد على أندرويد | Android IDE |
+اضغط على رقم الإصدار للانتقال إلى صفحة التحميل — الأرقام تُحدَّث تلقائياً من GitHub.
+
+| المشروع | الوصف | الإصدار | التنزيلات |
+|:---|:---|:---:|:---:|
+| **[app-modifier](https://github.com/write2mustaf-cpu/app-modifier)** | استنساخ أي تطبيق مثبّت وإعادة تسميته وتوقيعه، مع شاشات بداية وأكواد تنشيط<br/><sub>Android · Java</sub> | [![v](https://img.shields.io/github/v/release/write2mustaf-cpu/app-modifier?style=flat-square&color=7C3AED&label=%20)](https://github.com/write2mustaf-cpu/app-modifier/releases/latest) | [![dl](https://img.shields.io/github/downloads/write2mustaf-cpu/app-modifier/total?style=flat-square&color=3B82F6&label=%20)](https://github.com/write2mustaf-cpu/app-modifier/releases) |
+| **[injector-pro](https://github.com/write2mustaf-cpu/injector-pro)** | حاقن برو — استوديو أندرويد محلي لحقن دايلوك أو زر عائم داخل تطبيق تملكه، ثم إعادة البناء والتوقيع<br/><sub>Android · Kotlin</sub> | [![v](https://img.shields.io/github/v/release/write2mustaf-cpu/injector-pro?style=flat-square&color=7C3AED&label=%20)](https://github.com/write2mustaf-cpu/injector-pro/releases/latest) | [![dl](https://img.shields.io/github/downloads/write2mustaf-cpu/injector-pro/total?style=flat-square&color=3B82F6&label=%20)](https://github.com/write2mustaf-cpu/injector-pro/releases) |
+| **[tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro)** | بريد مؤقت برو — صندوق بريد مؤقّت مفتوح المصدر، بلا إعلانات ولا متتبّعات<br/><sub>Kotlin · Material 3</sub> | [![v](https://img.shields.io/github/v/release/write2mustaf-cpu/tempmail-pro?style=flat-square&color=7C3AED&label=%20)](https://github.com/write2mustaf-cpu/tempmail-pro/releases/latest) | [![dl](https://img.shields.io/github/downloads/write2mustaf-cpu/tempmail-pro/total?style=flat-square&color=3B82F6&label=%20)](https://github.com/write2mustaf-cpu/tempmail-pro/releases) |
+| **[tahweel-pro](https://github.com/write2mustaf-cpu/tahweel-pro)** | تحويل برو — تحويل الرصيد والوحدات والفواتير والكاش لشبكتي MTN وسيريتل<br/><sub>Android · Java</sub> | [![v](https://img.shields.io/github/v/release/write2mustaf-cpu/tahweel-pro?style=flat-square&color=7C3AED&label=%20)](https://github.com/write2mustaf-cpu/tahweel-pro/releases/latest) | [![dl](https://img.shields.io/github/downloads/write2mustaf-cpu/tahweel-pro/total?style=flat-square&color=3B82F6&label=%20)](https://github.com/write2mustaf-cpu/tahweel-pro/releases) |
+| **[ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader)** | رفع الأرشيفات الكبيرة (ZIP/7z/APK/ISO) إلى GitHub Releases مع استكمال حقيقي وSHA-256<br/><sub>Kotlin · REST</sub> | [![v](https://img.shields.io/github/v/release/write2mustaf-cpu/ultragit-uploader?style=flat-square&color=7C3AED&label=%20)](https://github.com/write2mustaf-cpu/ultragit-uploader/releases/latest) | [![dl](https://img.shields.io/github/downloads/write2mustaf-cpu/ultragit-uploader/total?style=flat-square&color=3B82F6&label=%20)](https://github.com/write2mustaf-cpu/ultragit-uploader/releases) |
+| **[ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone)** | مركز تحكم لأجهزة أندرويد متعددة: شاشة حية، تحكم جماعي، أدوات ADB<br/><sub>Android · scrcpy</sub> | [![v](https://img.shields.io/github/v/release/write2mustaf-cpu/ControlPhone?style=flat-square&color=7C3AED&label=%20)](https://github.com/write2mustaf-cpu/ControlPhone/releases/latest) | [![dl](https://img.shields.io/github/downloads/write2mustaf-cpu/ControlPhone/total?style=flat-square&color=3B82F6&label=%20)](https://github.com/write2mustaf-cpu/ControlPhone/releases) |
+| **[Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA)** | استوديو بناء تطبيقات أندرويد على الهاتف: بلوكات مرئية، Java/Kotlin، مساعد AI<br/><sub>Android IDE</sub> | [![v](https://img.shields.io/github/v/release/write2mustaf-cpu/Sketchware-IA?style=flat-square&color=7C3AED&label=%20)](https://github.com/write2mustaf-cpu/Sketchware-IA/releases/latest) | [![dl](https://img.shields.io/github/downloads/write2mustaf-cpu/Sketchware-IA/total?style=flat-square&color=3B82F6&label=%20)](https://github.com/write2mustaf-cpu/Sketchware-IA/releases) |
+| **[CodeAssist](https://github.com/write2mustaf-cpu/CodeAssist)** | بيئة تطوير متكاملة لبناء تطبيقات أندرويد على أندرويد<br/><sub>Android IDE</sub> | [![v](https://img.shields.io/github/v/release/write2mustaf-cpu/CodeAssist?style=flat-square&color=7C3AED&label=%20)](https://github.com/write2mustaf-cpu/CodeAssist/releases/latest) | [![dl](https://img.shields.io/github/downloads/write2mustaf-cpu/CodeAssist/total?style=flat-square&color=3B82F6&label=%20)](https://github.com/write2mustaf-cpu/CodeAssist/releases) |
 
 </div>
 
@@ -172,8 +194,6 @@
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=write2mustaf-cpu&theme=2077" alt="Profile details" width="98%" /><br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
@@ -204,7 +224,10 @@
 
 <div align="center">
 
-<img src="./assets/logo.png" width="110" alt="Logo" />
+<picture>
+  <source srcset="./assets/logo-320.webp" type="image/webp" />
+  <img src="./assets/logo-320.png" width="110" alt="Logo" />
+</picture>
 
 **مصطفى أبو محمد** · مطور تطبيقات
 
