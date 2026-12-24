@@ -142,7 +142,7 @@
 
 ## 🧰 التقنيات التي أعمل بها
 
-<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,gradle,git,github,linux,firebase,sqlite,android&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,gradle,git,github,linux,bash,sqlite,android&theme=dark" alt="Tech stack" />
 
 <br/><br/>
 
@@ -150,12 +150,16 @@
 
 <div dir="rtl" align="right">
 
-| المجال | الأدوات |
-|:---|:---|
-| **التطوير** | Android SDK · Kotlin · Java · Jetpack · Gradle |
-| **الواجهات** | Material 3 · Jetpack Compose · XML · تصميم RTL عربي |
-| **البيانات** | SQLite · Room · Firebase · REST APIs |
-| **الأدوات** | Git · GitHub Actions · ADB · توقيع APK · Coroutines |
+| المجال | الأدوات | الدليل من مشاريعي |
+|:---|:---|:---|
+| **التطوير** | Android SDK · Kotlin · Java · Gradle | [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro) · [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) |
+| **الواجهات** | Material 3 · Jetpack Compose · XML · RTL عربي | [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) · [injector-pro](https://github.com/write2mustaf-cpu/injector-pro) |
+| **البيانات والشبكة** | Room · SQLite · OkHttp · REST APIs | [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) · [ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone) |
+| **توقيع وتحليل الحزم** | apksigner · zipalign · aapt · smali · keystore | [app-modifier](https://github.com/write2mustaf-cpu/app-modifier) · [injector-pro](https://github.com/write2mustaf-cpu/injector-pro) |
+| **الأجهزة والاختبار** | ADB · scrcpy | [ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone) |
+| **الأتمتة** | GitHub Actions · Shell · Python | [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) · [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro) |
+
+<sub>لا أكتب هنا تقنية لا أستطيع إثباتها بمستودع — كل صف يعود إلى كود موجود فعلاً.</sub>
 
 </div>
 
