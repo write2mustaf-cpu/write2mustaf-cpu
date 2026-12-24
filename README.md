@@ -35,7 +35,8 @@
 &nbsp;
 <a href="#-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_See_my_work-0B1026?style=for-the-badge&logo=github&logoColor=C084FC" alt="See my work" /></a>
 
-<sub dir="ltr">Android developer building Arabic-first apps — Kotlin · Java · Material 3. Open to collaborations.</sub>
+<p dir="rtl" align="center"><b>أبني تطبيقات أندرويد عربية من الفكرة إلى APK موقّع</b> — وأدوات APK لا تجدها جاهزة في أي مكان.</p>
+<sub dir="ltr">Arabic-first Android apps, from idea to signed APK — plus APK tooling you will not find off the shelf.</sub>
 
 <br/>
 
@@ -46,6 +47,32 @@
 ---
 
 <div dir="rtl" align="right">
+
+<table>
+<tr>
+<td width="33%" valign="top" align="right">
+
+**🚀 ما بنيته**
+
+8 تطبيقات أندرويد عربية · 334 إصداراً · 2,677 تنزيلاً — كلها منشورة كـ APK موقّع.
+
+</td>
+<td width="33%" valign="top" align="right">
+
+**🧰 ما أتقنه**
+
+Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · أتمتة النشر.
+
+</td>
+<td width="33%" valign="top" align="right">
+
+**📩 الخطوة التالية**
+
+[اطلب تطبيقك](https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml) — أو ابدأ من [المعرض](#-معرض-المشاريع).
+
+</td>
+</tr>
+</table>
 
 **المحتويات:**
 [من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [كيف نعمل](#-كيف-نعمل-معاً) · [روابطي](#-روابطي) · [التقنيات](#-التقنيات-التي-أعمل-بها) · [بأدلة](#-مهارات-بأدلة) · [المشاريع](#-مشاريع-مختارة) · [المعرض](#-معرض-المشاريع) · [اختر تطبيقك](#-أي-تطبيق-يناسبك) · [الثقة](#-الثقة-والشفافية) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [التثبيت](#-التثبيت-والتحقق) · [أسئلة](#-أسئلة-سريعة) · [ساهم](#-ساهم-وادعم) · [English](#-in-english) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
