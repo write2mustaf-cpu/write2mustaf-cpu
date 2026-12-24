@@ -36,13 +36,13 @@ ASSETS = [
 
 SWATCH = '  <li class="sw"><span class="dot-c" style="background:{hex}"></span><b>{hex}</b><small>{label}</small></li>'
 CARD = '''    <li class="asset">
-      <a class="thumb" href="../assets/{file}" target="_blank" rel="noopener">
-        <img src="../assets/{file}" alt="{title}" loading="lazy" decoding="async" />
+      <a class="thumb" href="./assets/{file}" target="_blank" rel="noopener">
+        <img src="./assets/{file}" alt="{title}" loading="lazy" decoding="async" />
       </a>
       <div class="meta">
         <b>{title}</b>
         <small>{note} · {size}</small>
-        <a class="dl" href="../assets/{file}" download>تحميل ↓</a>
+        <a class="dl" href="./assets/{file}" download>تحميل ↓</a>
       </div>
     </li>'''
 
