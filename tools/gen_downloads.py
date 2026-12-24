@@ -58,7 +58,13 @@ for slug, emoji, title in REPOS:
     if not rel or rel.get("message"):
         continue
     assets = [a for a in rel.get("assets", []) if not any(s in a["name"].lower() for s in SKIP)]
-    assets.sort(key=lambda a: -a["size"])
+    def rank(a):
+        low = a["name"].lower()
+        pri = 0 if low.endswith(".apk") else 1 if low.endswith((".exe", ".msi")) else 2
+        debug = 1 if "debug" in low else 0
+        return (pri, debug, -a["size"])
+
+    assets.sort(key=rank)
     if not assets:
         continue
     apps += 1
@@ -70,8 +76,9 @@ for slug, emoji, title in REPOS:
     for a in assets[:3]:
         label, icon = platform_of(a["name"])
         items.append(
-            f'<li><a href="{a["browser_download_url"]}"><span>{icon} {html.escape(a["name"])}</span>'
-            f'<small>{label} · {human(a["size"])} · {a["download_count"]} تنزيل</small></a></li>'
+            f'<li><a href="{a["browser_download_url"]}" title="{html.escape(a["name"])}">'
+            f'<span>{html.escape(a["name"])}</span>'
+            f'<small>{icon} {label} · {human(a["size"])} · {a["download_count"]} تنزيل</small></a></li>'
         )
 
     rows.append(f'''  <article class="app">
@@ -125,7 +132,8 @@ page = f'''<!DOCTYPE html>
   .files a{{display:flex; flex-direction:column; gap:2px; padding:10px 12px; border-radius:12px;
     border:1px solid var(--line); background:rgba(124,58,237,.10); font-size:13px; color:inherit}}
   .files a:hover{{border-color:var(--purple-2); background:rgba(124,58,237,.20)}}
-  .files span{{direction:ltr; text-align:right; font-family:ui-monospace,monospace; font-size:12px; word-break:break-all}}
+  .files span{{direction:ltr; text-align:right; font-family:ui-monospace,monospace; font-size:12px;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}}
   .files small{{color:var(--muted); font-size:11px}}
   .more{{font-size:13px; color:var(--purple-3); font-weight:700}}
   [data-theme="light"] .more{{color:#6D28D9}}
