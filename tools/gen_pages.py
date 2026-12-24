@@ -1,4 +1,4 @@
-import json, re, html, urllib.request, os
+import json, re, html, urllib.request, os, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://api.github.com"
@@ -190,8 +190,9 @@ TMPL = """<!DOCTYPE html>
 <meta property="og:image" content="https://write2mustaf-cpu.github.io/write2mustaf-cpu/assets/social/{slug}.png" />
 <meta property="og:url" content="https://write2mustaf-cpu.github.io/write2mustaf-cpu/p/{slug}.html" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="../assets/logo.png" />
+<link rel="icon" href="../assets/logo-64.png" />
 <link rel="stylesheet" href="../assets/site.css" />
+{jsonld}
 <style>
   .top{{display:flex; align-items:center; gap:14px; padding:22px 0}}
   .top a.back{{color:var(--muted); font-size:14px}}
@@ -213,7 +214,7 @@ TMPL = """<!DOCTYPE html>
 <body>
 <header>
   <div class="wrap top">
-    <a class="brand" href="../index.html"><img src="../assets/logo.png" alt="الشعار" /> مصطفى أبو محمد</a>
+    <a class="brand" href="../index.html"><picture><source srcset="../assets/logo-64.webp" type="image/webp" /><img src="../assets/logo-64.png" width="64" height="64" alt="الشعار" decoding="async" /></picture> مصطفى أبو محمد</a>
     <a class="back" href="../index.html#projects">← كل المشاريع</a>
     <div class="hdr-actions">
       <button id="themeToggle" class="ico-btn" type="button" aria-label="تبديل المظهر" aria-pressed="false" title="تبديل المظهر">🌙</button>
@@ -223,7 +224,7 @@ TMPL = """<!DOCTYPE html>
 
 <main class="wrap">
   <div class="head">
-    <img src="../assets/avatar-460.png" alt="" />
+    <picture><source srcset="../assets/avatar-96.webp" type="image/webp" /><img src="../assets/avatar-96.png" width="96" height="96" alt="" decoding="async" /></picture>
     <div>
       <div class="kicker">{emoji} مشروع مفتوح المصدر</div>
       <h1>{name}</h1>
@@ -288,7 +289,18 @@ for slug, emoji, tech, blurb in REPOS:
     self_ref = f"/p/{slug}.html"
     if home and "github.com/write2mustaf-cpu" not in home and self_ref not in home:
         home_btn = f'<a class="btn btn-ghost" href="{html.escape(home)}">🌐 الموقع</a>'
-    page = TMPL.format(name=html.escape(slug), slug=slug, emoji=emoji, desc=desc,
+    jsonld = '<script type="application/ld+json">' + json.dumps({
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": slug,
+        "description": re.sub(r"<[^>]+>", "", desc),
+        "codeRepository": f"https://github.com/{OWNER}/{slug}",
+        "programmingLanguage": meta.get("language") or "Android",
+        "keywords": ", ".join(topics[:10]),
+        "author": {"@type": "Person", "name": "مصطفى أبو محمد",
+                   "url": "https://write2mustaf-cpu.github.io/write2mustaf-cpu/"},
+    }, ensure_ascii=False, indent=2) + "</script>"
+    page = TMPL.format(jsonld=jsonld, name=html.escape(slug), slug=slug, emoji=emoji, desc=desc,
                        desc_plain=html.escape(re.sub(r"<[^>]+>", "", desc))[:180],
                        topic_chips=topic_chips, feature_block=feature_block,
                        owner=OWNER, home_btn=home_btn)
@@ -296,4 +308,16 @@ for slug, emoji, tech, blurb in REPOS:
     cards.append((slug, emoji, tech, blurb, len(feats), bool(home_btn)))
     print(f"{slug}: features={len(feats)} topics={len(topics)}")
 
-print("done:", len(cards), "pages")
+BASE = "https://write2mustaf-cpu.github.io/write2mustaf-cpu/"
+today = datetime.date.today().isoformat()
+urls = [""] + [f"p/{slug}.html" for slug, *_ in REPOS]
+body = "".join(
+    f"  <url>\n    <loc>{BASE}{u}</loc>\n    <lastmod>{today}</lastmod>\n"
+    f"    <changefreq>monthly</changefreq>\n    <priority>{'1.0' if not u else '0.8'}</priority>\n  </url>\n"
+    for u in urls
+)
+open(f"{ROOT}/sitemap.xml", "w", encoding="utf-8").write(
+    '<?xml version="1.0" encoding="UTF-8"?>\n'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n"
+)
+print("done:", len(cards), "pages +", len(urls), "sitemap urls")
