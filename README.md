@@ -32,10 +32,14 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/%D9%85%D8%B3%D8%AA%D9%88%D8%AF%D8%B9%D8%A7%D8%AA-11-0B1026?style=flat-square&logo=github&logoColor=C084FC" alt="11 مستودعاً" />
-<img src="https://img.shields.io/badge/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA_%D8%A8%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-8-0B1026?style=flat-square&logo=android&logoColor=3DDC84" alt="8 تطبيقات" />
-<img src="https://img.shields.io/badge/%D8%AA%D9%86%D8%B2%D9%8A%D9%84%D8%A7%D8%AA-2%2C600%2B-0B1026?style=flat-square&logo=github&logoColor=A855F7" alt="+2,600 تنزيل" />
-<img src="https://img.shields.io/badge/%D9%85%D9%86%D8%B5%D8%A7%D8%AA-3-0B1026?style=flat-square&logo=linux&logoColor=94A3B8" alt="3 منصات" />
+<table>
+<tr>
+<td align="center" width="25%">📦<br/><b>11</b><br/><sub>مستودعاً</sub></td>
+<td align="center" width="25%">📱<br/><b>8</b><br/><sub>تطبيقات بإصدارات</sub></td>
+<td align="center" width="25%">⬇️<br/><b>+2,600</b><br/><sub>تنزيل</sub></td>
+<td align="center" width="25%">🖥️<br/><b>3</b><br/><sub>منصات</sub></td>
+</tr>
+</table>
 
 </div>
 
