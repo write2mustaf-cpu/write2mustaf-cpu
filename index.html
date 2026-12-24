@@ -26,124 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet" />
-<style>
-  :root{
-    --navy:#070A1C; --navy-2:#0B1026; --card:#101529; --line:rgba(139,92,246,.22);
-    --purple:#7C3AED; --purple-2:#A855F7; --purple-3:#C084FC; --blue:#3B82F6;
-    --text:#E7EAF3; --muted:#9AA3BF;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{
-    margin:0; font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
-    background:var(--navy); color:var(--text); line-height:1.8; overflow-x:hidden;
-  }
-  body::before{
-    content:""; position:fixed; inset:-20% -10% auto -10%; height:90vh; z-index:-1;
-    background:
-      radial-gradient(45% 45% at 80% 10%, rgba(168,85,247,.35), transparent 70%),
-      radial-gradient(40% 40% at 10% 30%, rgba(59,130,246,.25), transparent 70%);
-    filter:blur(20px);
-  }
-  body::after{
-    content:""; position:fixed; inset:0; z-index:-1; opacity:.35;
-    background-image:radial-gradient(rgba(139,92,246,.22) 1px, transparent 1px);
-    background-size:44px 44px;
-  }
-  a{color:inherit; text-decoration:none}
-  .wrap{max-width:1080px; margin:0 auto; padding:0 22px}
-  header{position:sticky; top:0; z-index:5; backdrop-filter:blur(14px);
-    background:rgba(7,10,28,.72); border-bottom:1px solid var(--line)}
-  header .wrap{display:flex; align-items:center; gap:18px; height:68px}
-  .brand{display:flex; align-items:center; gap:10px; font-weight:800}
-  .brand img{width:34px; height:34px; border-radius:9px}
-  nav{margin-inline-start:auto; display:flex; gap:20px; font-size:14.5px; color:var(--muted)}
-  nav a:hover{color:var(--purple-3)}
-  @media (max-width:720px){ nav{display:none} }
-
-  .hero{display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:center; padding:74px 0 50px}
-  @media (max-width:860px){ .hero{grid-template-columns:1fr; text-align:center; padding-top:50px} .hero .logo{order:-1} }
-  .pill{display:inline-flex; align-items:center; gap:8px; font-size:14px; padding:6px 14px; border-radius:999px;
-    background:rgba(124,58,237,.16); border:1px solid rgba(168,85,247,.45); color:#EBD9FF}
-  .dot{width:8px;height:8px;border-radius:50%;background:#FB923C; box-shadow:0 0 12px #FB923C}
-  h1{font-size:clamp(34px,5.2vw,56px); line-height:1.25; margin:18px 0 10px; font-weight:800}
-  h1 span{background:linear-gradient(90deg,var(--purple-3),var(--blue)); -webkit-background-clip:text; background-clip:text; color:transparent}
-  .lead{color:var(--muted); font-size:17px; max-width:56ch; margin:0 auto}
-  .cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:26px}
-  @media (max-width:860px){ .cta{justify-content:center} }
-  .btn{display:inline-flex; align-items:center; gap:8px; padding:12px 22px; border-radius:14px; font-weight:600; font-size:15px;
-    border:1px solid transparent; transition:.18s transform,.18s box-shadow}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-primary{background:linear-gradient(120deg,var(--purple),var(--blue)); box-shadow:0 12px 30px -12px rgba(124,58,237,.9)}
-  .btn-ghost{background:rgba(255,255,255,.04); border-color:var(--line); color:var(--text)}
-  .logo{display:flex; justify-content:center}
-  .logo img{width:min(320px,74vw); border-radius:34px; box-shadow:0 30px 70px -30px rgba(124,58,237,.85)}
-
-  section{padding:52px 0}
-  .kicker{color:var(--purple-3); font-size:14px; font-weight:700; letter-spacing:.4px}
-  h2{font-size:clamp(24px,3.4vw,34px); margin:6px 0 22px; font-weight:800}
-  .grid{display:grid; gap:16px}
-  .g4{grid-template-columns:repeat(4,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
-  @media (max-width:900px){ .g4,.g3{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:620px){ .g4,.g3,.g2{grid-template-columns:1fr} }
-  .card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
-    border:1px solid var(--line); border-radius:18px; padding:20px; transition:.18s}
-  .card:hover{border-color:rgba(168,85,247,.6); transform:translateY(-3px); box-shadow:0 18px 40px -24px rgba(124,58,237,.8)}
-  .card h3{margin:10px 0 6px; font-size:17px}
-  .card p{margin:0; color:var(--muted); font-size:14.5px}
-  .ico{font-size:22px}
-  .stat{text-align:center}
-  .stat b{display:block; font-size:30px; background:linear-gradient(90deg,var(--purple-3),var(--blue));
-    -webkit-background-clip:text; background-clip:text; color:transparent}
-  .stat span{color:var(--muted); font-size:13.5px}
-  .tag{display:inline-block; font-size:12.5px; color:#D8C7FF; background:rgba(124,58,237,.15);
-    border:1px solid rgba(168,85,247,.3); padding:2px 10px; border-radius:999px; margin-top:12px}
-  .links{display:flex; gap:12px; flex-wrap:wrap}
-  .link{flex:1 1 200px; display:flex; align-items:center; gap:12px; padding:16px 18px; border-radius:16px;
-    background:rgba(255,255,255,.04); border:1px solid var(--line); transition:.18s}
-  .link:hover{background:rgba(124,58,237,.14); border-color:rgba(168,85,247,.6)}
-  .link small{display:block; color:var(--muted); font-size:12.5px}
-  footer{border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:13.5px; text-align:center}
-
-  .chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:8px}
-  .chip{font-size:13.5px; padding:6px 16px; border-radius:999px; color:#E4D8FF;
-    background:linear-gradient(180deg,rgba(124,58,237,.22),rgba(59,130,246,.12));
-    border:1px solid rgba(168,85,247,.35); transition:.16s}
-  .chip:hover{transform:translateY(-2px); border-color:rgba(192,132,252,.8)}
-
-  .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease}
-  .reveal.in{opacity:1; transform:none}
-  @media (prefers-reduced-motion:reduce){ .reveal{opacity:1; transform:none; transition:none} }
-
-  /* ---- light theme ---- */
-  [data-theme="light"]{
-    --navy:#F5F6FC; --navy-2:#fff; --card:#fff; --line:rgba(124,58,237,.2);
-    --text:#141A2E; --muted:#5A6480; color-scheme:light;
-  }
-  [data-theme="light"] body::before{opacity:.55}
-  [data-theme="light"] body::after{opacity:.16}
-  [data-theme="light"] header{background:rgba(255,255,255,.8)}
-  [data-theme="light"] .card,
-  [data-theme="light"] .link{background:#fff; box-shadow:0 14px 34px -26px rgba(24,20,60,.55)}
-  [data-theme="light"] .chip{background:rgba(124,58,237,.08); color:#4C1D95}
-  [data-theme="light"] .pill{background:rgba(124,58,237,.1); color:#4C1D95}
-  [data-theme="light"] h1 span{background:linear-gradient(90deg,#6D28D9,#1D4ED8); -webkit-background-clip:text; background-clip:text}
-  [data-theme="light"] .kicker{color:#6D28D9}
-  [data-theme="light"] .lead{color:#4A5470}
-  body, header, .card, .link, .chip, h1, .lead{transition:background-color .3s ease, color .3s ease, border-color .3s ease}
-
-  /* ---- a11y + utils ---- */
-  .skip{position:absolute; inset-inline-start:-999px; top:8px; z-index:20; background:var(--purple);
-    color:#fff; padding:10px 18px; border-radius:12px; font-weight:700}
-  .skip:focus{inset-inline-start:12px}
-  :focus-visible{outline:2px solid var(--purple-3); outline-offset:3px; border-radius:10px}
-  .ico-btn{width:40px; height:40px; display:grid; place-items:center; border-radius:12px; cursor:pointer;
-    background:rgba(255,255,255,.06); border:1px solid var(--line); color:var(--text); font-size:16px}
-  [data-theme="light"] .ico-btn{background:#fff}
-  .ico-btn:hover{border-color:rgba(192,132,252,.8)}
-  .hdr-actions{display:flex; align-items:center; gap:10px; margin-inline-start:auto}
-  nav{margin-inline-start:0}
-</style>
+<link rel="stylesheet" href="./assets/site.css" />
 </head>
 <body>
 
@@ -224,35 +107,35 @@
       <div class="kicker">أعمالي</div>
       <h2>🚀 مشاريع مختارة</h2>
       <div class="grid g3">
-        <a class="card" href="https://github.com/write2mustaf-cpu/app-modifier">
+        <a class="card" href="./p/app-modifier.html">
           <div class="ico">📦</div><h3>app-modifier</h3>
           <p>استنساخ أي تطبيق مثبّت وإعادة تسميته وتوقيعه، مع شاشات بداية وأكواد تنشيط.</p>
           <span class="tag">Android · Java</span></a>
-        <a class="card" href="https://github.com/write2mustaf-cpu/injector-pro">
+        <a class="card" href="./p/injector-pro.html">
           <div class="ico">💉</div><h3>Injection Pro</h3>
           <p>حاقن برو — استوديو محلي لحقن دايلوك أو زر عائم داخل تطبيق تملكه، ثم إعادة البناء والتوقيع.</p>
           <span class="tag">Android · Kotlin</span></a>
-        <a class="card" href="https://github.com/write2mustaf-cpu/tempmail-pro">
+        <a class="card" href="./p/tempmail-pro.html">
           <div class="ico">📧</div><h3>Temp Mail Pro</h3>
           <p>بريد مؤقت برو — صندوق بريد مؤقّت مفتوح المصدر، بلا إعلانات ولا متتبّعات.</p>
           <span class="tag">Kotlin · Material 3</span></a>
-        <a class="card" href="https://github.com/write2mustaf-cpu/tahweel-pro">
+        <a class="card" href="./p/tahweel-pro.html">
           <div class="ico">💳</div><h3>تحويل برو</h3>
           <p>تحويل الرصيد والوحدات والفواتير والكاش لشبكتي MTN وسيريتل.</p>
           <span class="tag">Android · Java</span></a>
-        <a class="card" href="https://github.com/write2mustaf-cpu/ultragit-uploader">
+        <a class="card" href="./p/ultragit-uploader.html">
           <div class="ico">⬆️</div><h3>UltraGit Uploader</h3>
           <p>رفع الأرشيفات الكبيرة إلى GitHub Releases مع استكمال حقيقي وSHA-256.</p>
           <span class="tag">Kotlin · REST</span></a>
-        <a class="card" href="https://github.com/write2mustaf-cpu/ControlPhone">
+        <a class="card" href="./p/ControlPhone.html">
           <div class="ico">🎛️</div><h3>ControlPhone</h3>
           <p>مركز تحكم لأجهزة أندرويد متعددة: شاشة حية، تحكم جماعي، أدوات ADB.</p>
           <span class="tag">Android · scrcpy</span></a>
-        <a class="card" href="https://github.com/write2mustaf-cpu/Sketchware-IA">
+        <a class="card" href="./p/Sketchware-IA.html">
           <div class="ico">🧩</div><h3>Sketchware IA</h3>
           <p>استوديو بناء تطبيقات على الهاتف: بلوكات مرئية، Java/Kotlin، ومساعد AI.</p>
           <span class="tag">Android IDE</span></a>
-        <a class="card" href="https://github.com/write2mustaf-cpu/CodeAssist">
+        <a class="card" href="./p/CodeAssist.html">
           <div class="ico">🛠️</div><h3>CodeAssist</h3>
           <p>بيئة تطوير متكاملة لبناء تطبيقات أندرويد على أندرويد.</p>
           <span class="tag">Android IDE</span></a>

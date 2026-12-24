@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sketchware-IA — مصطفى أبو محمد</title>
+<meta name="description" content="On-device Android IDE: visual blocks, Java/Kotlin, AI assistant, 2D game engine and signed APK builds. استوديو بناء تطبيقات أندرويد على الهاتف." />
+<meta property="og:title" content="Sketchware-IA — مصطفى أبو محمد" />
+<meta property="og:description" content="On-device Android IDE: visual blocks, Java/Kotlin, AI assistant, 2D game engine and signed APK builds. استوديو بناء تطبيقات أندرويد على الهاتف." />
+<meta property="og:image" content="https://write2mustaf-cpu.github.io/write2mustaf-cpu/assets/social/Sketchware-IA.png" />
+<meta property="og:url" content="https://write2mustaf-cpu.github.io/write2mustaf-cpu/p/Sketchware-IA.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="../assets/logo.png" />
+<link rel="stylesheet" href="../assets/site.css" />
+<style>
+  .top{display:flex; align-items:center; gap:14px; padding:22px 0}
+  .top a.back{color:var(--muted); font-size:14px}
+  .top a.back:hover{color:var(--purple-3)}
+  .head{padding:28px 0 8px; display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+  .head img{width:64px; height:64px; border-radius:16px}
+  .head h1{margin:0; font-size:clamp(28px,5vw,44px); direction:ltr}
+  .sub{color:var(--muted); font-size:17px; max-width:70ch; margin:14px 0 0}
+  .feat{display:grid; gap:12px; margin:22px 0 0; padding:0; list-style:none}
+  .feat li{display:flex; gap:12px; padding:14px 18px; border-radius:14px; background:rgba(255,255,255,.04);
+    border:1px solid var(--line)}
+  [data-theme="light"] .feat li{background:#fff}
+  .feat li b{color:var(--purple-3); flex:none}
+  [data-theme="light"] .feat li b{color:#6D28D9}
+  .acts{display:flex; gap:12px; flex-wrap:wrap; margin-top:26px}
+  .note{color:var(--muted); font-size:13px; margin-top:26px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../index.html"><img src="../assets/logo.png" alt="الشعار" /> مصطفى أبو محمد</a>
+    <a class="back" href="../index.html#projects">← كل المشاريع</a>
+    <div class="hdr-actions">
+      <button id="themeToggle" class="ico-btn" type="button" aria-label="تبديل المظهر" aria-pressed="false" title="تبديل المظهر">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="head">
+    <img src="../assets/avatar-460.png" alt="" />
+    <div>
+      <div class="kicker">🧩 مشروع مفتوح المصدر</div>
+      <h1>Sketchware-IA</h1>
+    </div>
+  </div>
+  <p class="sub">On-device Android IDE: visual blocks, Java/Kotlin, AI assistant, 2D game engine and signed APK builds. استوديو بناء تطبيقات أندرويد على الهاتف.</p>
+  <div class="chips" style="margin-top:18px"><span class="chip">ai-assistant</span><span class="chip">android</span><span class="chip">android-development</span><span class="chip">apk-builder</span><span class="chip">app-builder</span><span class="chip">code-editor</span><span class="chip">ide</span><span class="chip">java</span><span class="chip">kotlin</span><span class="chip">sketchware</span></div>
+
+  <h2 style="margin-top:34px">✨ أبرز المميزات</h2><ul class="feat"><li><b>◆</b><span>نزّل ملف APK المناسب لمعمارية جهازك من أحدث إصدار.</span></li><li><b>◆</b><span>اسمح للمتصفح أو مدير الملفات بتثبيت التطبيقات من مصادر غير معروفة.</span></li><li><b>◆</b><span>افتح الملف وثبّته.</span></li><li><b>◆</b><span>عند أول تشغيل، امنح صلاحية التخزين ليتمكّن التطبيق من حفظ المشاريع وبناء الملفات.</span></li><li><b>◆</b><span>Allow your browser or file manager to install apps from unknown sources.</span></li><li><b>◆</b><span>Open the file and install it.</span></li></ul>
+
+  <div class="acts">
+    <a class="btn btn-primary" href="https://github.com/write2mustaf-cpu/Sketchware-IA">💻 الكود على GitHub</a>
+    <a class="btn btn-ghost" href="https://github.com/write2mustaf-cpu/Sketchware-IA/releases/latest">⬇️ أحدث إصدار</a>
+    <a class="btn btn-ghost" href="https://github.com/write2mustaf-cpu/Sketchware-IA/issues">🐞 مشكلة أو اقتراح</a>
+    <a class="btn btn-ghost" href="https://t.me/SourceForging">🌐 الموقع</a>
+  </div>
+
+  <p class="note">المعلومات مأخوذة من مستودع المشروع على GitHub — قد تتغيّر مع التحديثات.</p>
+</main>
+
+<footer>
+  <div class="wrap">مصطفى أبو محمد · مطور تطبيقات — <a href="../index.html">الصفحة الرئيسية</a></div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById('themeToggle'), K = 'w2m-theme';
+    function apply(t) {
+      root.setAttribute('data-theme', t);
+      var dark = t !== 'light';
+      btn.textContent = dark ? '🌙' : '☀️';
+      btn.setAttribute('aria-pressed', String(!dark));
+    }
+    apply(localStorage.getItem(K) || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+    btn.addEventListener('click', function () {
+      var n = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      localStorage.setItem(K, n); apply(n);
+    });
+  })();
+</script>
+</body>
+</html>
