@@ -7,7 +7,7 @@
 <br/><br/>
 
 <a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml"><img src="https://img.shields.io/badge/%F0%9F%93%A9_Request_an_app-7C3AED?style=for-the-badge" alt="Request an app" /></a>
-<a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_Gallery-0B1026?style=for-the-badge&logo=github&logoColor=C084FC" alt="Gallery" /></a>
+<a href="https://write2mustaf-cpu.github.io/write2mustaf-cpu/#projects"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_Gallery-0B1026?style=for-the-badge&logo=github&logoColor=C084FC" alt="Gallery" /></a>
 <a href="https://t.me/+ZXt8aHvs5ok2ZjM0"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="mailto:mwings740@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
