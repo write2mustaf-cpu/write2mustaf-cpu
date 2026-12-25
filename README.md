@@ -362,6 +362,8 @@ Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · 
 
 كل تطبيقاتي تُوزّع كملفات APK مباشرة من صفحة Releases — بلا متجر ولا حساب.
 
+<img src="./assets/install-steps.png" alt="التثبيت في ثلاث خطوات: نزّل ملف APK، افتح الملف، اسمح بالتثبيت" width="100%" />
+
 | السؤال | الجواب |
 |:---|:---|
 | **كيف أثبّت الملف؟** | نزّل ملف APK من صفحة Releases، ثم افتحه. إن ظهرت رسالة «التثبيت من مصادر غير معروفة»، فعّل الإذن لتطبيق الملفات أو المتصفح فقط، ثم أعد المحاولة. |
@@ -472,12 +474,14 @@ shasum -a 256 app.apk
 
 **Mustafa Abu Muhammad** — Android developer building Arabic-first apps.
 
-I design and ship production Android apps end to end: Kotlin/Java, Material 3, proper RTL layout, signed release APKs, and automated releases on GitHub. My tools focus on APK workflows — cloning, re-signing, and injecting into apps you own.
+I design and ship production Android apps end to end: Kotlin/Java, Material 3, real RTL layout (designed in Arabic, not translated into it), signed release APKs, and automated releases on GitHub. My tools focus on APK workflows — cloning, re-signing, and injecting into apps you own.
 
-- **Shipped:** 8 apps · 334 releases · 2,600+ downloads
-- **Stack:** Kotlin · Java · Android SDK · Material 3 · Room/SQLite · REST · GitHub Actions
-- **Selected work:** [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) (Android IDE) · [tahweel-pro](https://github.com/write2mustaf-cpu/tahweel-pro) (telecom) · [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) (large-asset uploader) · [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro)
-- **Integrity:** every Android release ships a `SHA-256` checksum.
+- **Shipped:** 8 apps · 334 releases · 2,677 downloads — every one a signed APK, published with release notes
+- **Stack:** Kotlin · Java · Android SDK · Material 3 · Compose · Room/SQLite · OkHttp/REST · GitHub Actions
+- **APK tooling:** [app-modifier](https://github.com/write2mustaf-cpu/app-modifier) (clone + re-sign) · [injector-pro](https://github.com/write2mustaf-cpu/injector-pro) (inject, rebuild, re-sign) · [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) (resumable large uploads)
+- **Selected work:** [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) (on-device Android IDE) · [tahweel-pro](https://github.com/write2mustaf-cpu/tahweel-pro) (telecom) · [ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone) (multi-device control) · [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro) (temp mail)
+- **Integrity:** every Android release ships a `SHA-256` checksum you can verify locally.
+- **Availability:** open to freelance and contract work — [request a project](https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml)
 - **Contact:** [mwings740@gmail.com](mailto:mwings740@gmail.com) · [Telegram](https://t.me/SourceForging)
 
 </div>
