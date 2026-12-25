@@ -48,31 +48,12 @@
 
 <div dir="rtl" align="right">
 
-<table>
-<tr>
-<td width="33%" valign="top" align="right">
-
-**🚀 ما بنيته**
-
-8 تطبيقات أندرويد عربية · 334 إصداراً · 2,677 تنزيلاً — كلها منشورة كملفات APK موقّعة.
-
-</td>
-<td width="33%" valign="top" align="right">
-
-**🧰 ما أتقنه**
-
-Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · أتمتة النشر.
-
-</td>
-<td width="33%" valign="top" align="right">
-
-**📩 الخطوة التالية**
-
-[اطلب تطبيقك](https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml) — أو ابدأ من [المعرض](#-معرض-المشاريع).
-
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/8_APPS-7C3AED?style=for-the-badge&logo=android&logoColor=white" alt="8 apps" /></a>
+<a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/334_RELEASES-6D28D9?style=for-the-badge&logo=git&logoColor=white" alt="334 releases" /></a>
+<a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/2,677_DOWNLOADS-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="2,677 downloads" /></a>
+<a href="#-التثبيت-والتحقق"><img src="https://img.shields.io/badge/SHA--256_VERIFIED-16A34A?style=for-the-badge&logo=shield&logoColor=white" alt="SHA-256 verified" /></a>
+</p>
 
 **المحتويات:**
 [من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [كيف نعمل](#-كيف-نعمل-معاً) · [روابطي](#-روابطي) · [التقنيات](#-التقنيات-التي-أعمل-بها) · [بأدلة](#-مهارات-بأدلة) · [المشاريع](#-مشاريع-مختارة) · [المعرض](#-معرض-المشاريع) · [اختر تطبيقك](#-أي-تطبيق-يناسبك) · [الثقة](#-الثقة-والشفافية) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [التثبيت](#-التثبيت-والتحقق) · [أسئلة](#-أسئلة-سريعة) · [ساهم](#-ساهم-وادعم) · [English](#-in-english) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
@@ -100,12 +81,9 @@ Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · 
 
 ## 🎯 لماذا أنا
 
-| ما يميّزني | الدليل |
-|:---|:---|
-| **من الفكرة إلى APK** | لا أسلّم «كوداً» فقط — أسلّم تطبيقاً موقّعاً قابلاً للتثبيت: **8 تطبيقات منشورة · 334 إصداراً · 2,677 تنزيلاً**، كلها في [المعرض](#-معرض-المشاريع) |
-| **عربية أولاً، لا ترجمة** | الواجهة تُصمَّم RTL من الأساس: اتجاه، خطوط، وأيقونات متماثلة — افتح أي تطبيق في المعرض واختبر بنفسك |
-| **أدوات APK متقدمة** | ثلاث أدوات بنيتها بنفسي: [app-modifier](https://github.com/write2mustaf-cpu/app-modifier) (استنساخ وتوقيع) · [injector-pro](https://github.com/write2mustaf-cpu/injector-pro) (حقن ثم إعادة بناء) · [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) (رفع مُستكمَل) |
-| **تسليم قابل للتحقق** | كل إصدار أندرويد يُرفق ببصمة SHA-256 — يمكنك التأكد أن الملف لم يُعدّل قبل تثبيته ([الطريقة](#-التثبيت-والتحقق)) |
+<img src="./assets/why-card.png" alt="لماذا أنا: من الفكرة للنشر · عربية أولاً · أدوات APK · تسليم موثّق" width="100%" />
+
+**الأدلة:** [app-modifier](https://github.com/write2mustaf-cpu/app-modifier) · [injector-pro](https://github.com/write2mustaf-cpu/injector-pro) · [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) · [المعرض](#-معرض-المشاريع)
 
 </div>
 
@@ -116,12 +94,13 @@ Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · 
 
 ## 🤝 كيف نعمل معاً
 
-| الخطوة | ماذا يحدث |
-|:---:|:---|
-| **1. الفكرة** | ترسل وصف تطبيقك في رسالة واحدة: لمن؟ ما وظيفته؟ وما الذي يجب أن يعمل في النسخة الأولى؟ |
-| **2. العرض** | أرد عليك بخطة قصيرة: المدة، المتطلبات، وما ستحصل عليه بالضبط — قبل أي عمل. |
-| **3. البناء** | أبني على مراحل، وترى نسخة قابلة للتثبيت (APK) بعد كل مرحلة، لا في النهاية فقط. |
-| **4. التسليم** | تطبيق موقّع + ملفات الإصدار + التحقق SHA-256، مع دعم بعد التسليم وتحديثات. |
+<img src="./assets/process-card.png" alt="كيف نعمل: الفكرة · العرض · البناء · التسليم" width="100%" />
+
+<div align="center">
+
+<a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Start_a_project-7C3AED?style=for-the-badge" alt="Start a project" /></a>
+
+</div>
 
 </div>
 
@@ -198,7 +177,10 @@ Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · 
 
 ## 🧩 مهارات بأدلة
 
-كل سطر هنا يقودك إلى الكود الذي يثبته — بلا شعارات:
+كل سطر يقودك إلى الكود الذي يثبته.
+
+<details>
+<summary><b>افتح الجدول الكامل</b></summary>
 
 | المهارة | أين استخدمتها |
 |:---|:---|
@@ -209,6 +191,8 @@ Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · 
 | **الشبكات و REST** | [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) (رفع مُستكمَل + SHA-256) · [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro) |
 | **CI/CD و GitHub Actions** | [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) (بناء تلقائي لكل دفعة) · هذا المستودع (تحديث آلي أسبوعي) |
 | **ADB وأدوات سطح المكتب** | [ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone) (تحكم جماعي بأجهزة متعددة) |
+
+</details>
 
 </div>
 
@@ -307,7 +291,10 @@ Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · 
 
 ## 🧭 أي تطبيق يناسبك؟
 
-لا تُنزّل كل شيء — ابدأ من حاجتك:
+ابدأ من حاجتك، لا من الاسم.
+
+<details>
+<summary><b>افتح قائمة الاختيار</b></summary>
 
 | إذا كنت… | التطبيق | لماذا هذا تحديداً |
 |:---|:---|:---|
@@ -321,6 +308,8 @@ Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · 
 | تريد بيئة تطوير كاملة على أندرويد | [CodeAssist](https://github.com/write2mustaf-cpu/CodeAssist) | محرر كود + بناء + توقيع داخل الجهاز |
 
 <sub>الأدوات التي تعمل على APK مخصّصة لتطبيق تملكه أو لديك إذن به — لا غير.</sub>
+
+</details>
 
 </div>
 
@@ -344,12 +333,17 @@ Kotlin/Java · Material 3 · واجهات RTL · توقيع وتحليل APK · 
 
 ## 💼 ماذا أستطيع أن أبني لك؟
 
-| الخدمة | التفاصيل |
-|:---|:---|
-| 🚀 **تطبيق أندرويد كامل** | من الفكرة إلى ملف APK موقّع جاهز للنشر — واجهة عربية RTL وMaterial 3 وخطوط مريحة |
-| 🧰 **أدوات APK متقدمة** | استنساخ وإعادة بناء وتوقيع، حقن أدوات داخل تطبيق تملكه، أتمتة النشر والتحديث |
-| 🤖 **بوتات تلجرام** | بوتات دعم فني عربية تعمل 24/7 مع قواعد بيانات وتكامل APIs |
-| 🎨 **واجهات عربية أنيقة** | تصميم وتطبيق RTL احترافي، تحويل واجهات إنجليزية إلى عربية سليمة |
+<img src="./assets/services-card.png" alt="الخدمات: تطبيق أندرويد كامل · أدوات APK · بوتات تلجرام · واجهات عربية" width="100%" />
+
+<div align="center">
+
+<a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml"><img src="https://img.shields.io/badge/%F0%9F%93%A9_Request_now-A855F7?style=for-the-badge" alt="Request now" /></a>
+&nbsp;
+<a href="mailto:mwings740@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89_Email-EA4335?style=for-the-badge" alt="Email" /></a>
+&nbsp;
+<a href="https://t.me/+ZXt8aHvs5ok2ZjM0"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Telegram-229ED9?style=for-the-badge" alt="Telegram" /></a>
+
+</div>
 
 </div>
 
@@ -398,12 +392,17 @@ shasum -a 256 app.apk
 
 ## ❓ أسئلة سريعة
 
+<details>
+<summary><b>افتح الأسئلة</b></summary>
+
 | السؤال | الجواب |
 |:---|:---|
 | **كيف أطلب تطبيقاً؟** | املأ [نموذج طلب التطبيق](https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml) — ثمانية حقول فقط، أو راسلني على البريد أو مجموعة الدعم. ستجد الخطوات في [كيف نعمل معاً](#-كيف-نعمل-معاً). |
 | **كيف أتأكد أن الملف سليم؟** | كل إصدار أندرويد مرفق بملف `SHA-256`؛ قارن قيمة الملف بعد التنزيل بالقيمة في صفحة الإصدار — إن تطابقت فالملف لم يُعدّل. |
 | **أين أتابع الإصدارات الجديدة؟** | [قناة التحديثات](https://t.me/SourceForging) أولاً، وصفحة Releases في كل مستودع ثانياً. |
 | **هل يمكن تعديل تطبيق ليس لي؟** | أدواتي تعمل على تطبيق **تملكه أو لديك إذن به** — الحقوق تبقى لأصحابها، وهذا شرط لا أتجاوزه. |
+
+</details>
 
 </div>
 
