@@ -153,20 +153,11 @@
 
 <br/><br/>
 
-</div>
+<img src="./assets/stack-card.png" alt="التقنيات: التطوير · الواجهات · البيانات والشبكة · الحزم والتوقيع · الأجهزة · الأتمتة" width="100%" />
 
-<div dir="rtl" align="right">
+<br/>
 
-| المجال | الأدوات | الدليل من مشاريعي |
-|:---|:---|:---|
-| **التطوير** | Android SDK · Kotlin · Java · Gradle | [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro) · [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) |
-| **الواجهات** | Material 3 · Jetpack Compose · XML · RTL عربي | [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) · [injector-pro](https://github.com/write2mustaf-cpu/injector-pro) |
-| **البيانات والشبكة** | Room · SQLite · OkHttp · REST APIs | [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) · [ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone) |
-| **توقيع وتحليل الحزم** | apksigner · zipalign · aapt · smali · keystore | [app-modifier](https://github.com/write2mustaf-cpu/app-modifier) · [injector-pro](https://github.com/write2mustaf-cpu/injector-pro) |
-| **الأجهزة والاختبار** | ADB · scrcpy | [ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone) |
-| **الأتمتة** | GitHub Actions · Shell · Python | [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) · [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro) |
-
-<sub>لا أكتب هنا تقنية لا أستطيع إثباتها بمستودع — كل صف يعود إلى كود موجود فعلاً.</sub>
+<sub dir="rtl">الأدلة: [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro) · [injector-pro](https://github.com/write2mustaf-cpu/injector-pro) · [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) · [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) · [ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone)</sub>
 
 </div>
 

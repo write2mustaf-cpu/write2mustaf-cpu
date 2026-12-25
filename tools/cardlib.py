@@ -77,3 +77,22 @@ def save(img, name):
     img.save(out, optimize=True)
     print(f"{name} {img.size} {os.path.getsize(out)//1024} KB")
     return out
+
+
+def text_w(d, text, f, rtl_text=True):
+    if rtl_text:
+        b = d.textbbox((0, 0), text, font=f, direction="rtl", language="ar")
+    else:
+        b = d.textbbox((0, 0), text, font=f)
+    return b[2] - b[0]
+
+
+def chip(d, x_right, y, text, accent=PURPLE, h=38, pad=16, size=19):
+    """Right-aligned pill; returns its width so callers can flow leftwards."""
+    f = font(size, bold=False)
+    w = text_w(d, text, f) + pad * 2
+    d.rounded_rectangle([x_right - w, y, x_right, y + h], radius=h // 2,
+                        fill=(30, 28, 60), outline=(58, 50, 104), width=1)
+    d.ellipse([x_right - w + 10, y + h / 2 - 3, x_right - w + 16, y + h / 2 + 3], fill=accent)
+    rtl(d, x_right - pad + 2, y + 9, text, f, INK)
+    return w
