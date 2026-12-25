@@ -31,6 +31,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/gen_stats_card.py
 
+      - name: Sync numbers from GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/sync_numbers.py
+
       - name: Regenerate cards
         run: |
           python3 tools/gen_master_card.py
@@ -46,11 +51,6 @@ jobs:
           python3 tools/gen_services_card.py
           python3 tools/gen_install_card.py
 
-      - name: Regenerate social preview
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/gen_social_preview.py
-
       - name: Regenerate latest-releases card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -65,10 +65,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain p brand.html downloads.html sitemap.xml assets/stats-card.png assets/latest-card.png assets/social-preview.png assets/install-steps.png assets/stack-card.png assets/master-card.png assets/og.png assets/social-preview.png assets/about-card.png assets/trust-card.png assets/cta-card.png assets/verify-card.png assets/projects-card.png assets/why-card.png assets/process-card.png assets/services-card.png)" ]; then
-            git add p brand.html downloads.html sitemap.xml assets/stats-card.png assets/latest-card.png
-            git commit -m "chore(pages): sync project pages from repositories"
+          git add -A p brand.html downloads.html sitemap.xml README.md assets tools/live_stats.json
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "chore(sync): refresh pages, cards and live numbers"
             git push
           else
-            echo "project pages already up to date"
+            echo "everything already up to date"
           fi

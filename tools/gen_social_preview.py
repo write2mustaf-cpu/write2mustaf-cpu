@@ -1,4 +1,6 @@
-"""Renders assets/social-preview.png (1280x640) — what Telegram/Facebook/X show when the profile is shared."""
+"""SUPERSEDED by tools/gen_og_card.py (writes og.png + social-preview.png).
+
+Renders assets/social-preview.png (1280x640) — what Telegram/Facebook/X show when the profile is shared."""
 import json
 import os
 import urllib.request

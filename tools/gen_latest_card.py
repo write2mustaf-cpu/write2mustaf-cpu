@@ -40,10 +40,14 @@ def when(iso):
     return f"{d.day} {MONTHS[d.month - 1]} {d.year}"
 
 
+APPS = ["Sketchware-IA", "tahweel-pro", "ultragit-uploader", "tempmail-pro",
+        "ControlPhone", "app-modifier", "injector-pro", "CodeAssist"]
+
+
 def collect(limit=4):
     rows = []
     for repo in api(f"/users/{OWNER}/repos?per_page=100&type=owner"):
-        if repo.get("fork"):
+        if repo.get("fork") or repo["name"] not in APPS:   # apps only, not the profile repo
             continue
         try:
             rels = api(f"/repos/{OWNER}/{repo['name']}/releases?per_page=5")

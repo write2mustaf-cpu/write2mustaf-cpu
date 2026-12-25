@@ -4,9 +4,12 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cardlib import (BLUE, INK, MUTED, PURPLE, VIOLET, canvas, chip, font, rtl, save, text_w)
+from live_stats import load as load_stats
 
 W, H = 1200, 300
-CHIPS = [("8 تطبيقات", PURPLE), ("334 إصداراً", VIOLET), ("2,677 تنزيلاً", BLUE),
+_S = load_stats()
+CHIPS = [(f"{_S['apps']} تطبيقات", PURPLE), (f"{_S['releases']} إصداراً", VIOLET),
+         (f"{_S['downloads']:,} تنزيلاً", BLUE),
          ("Kotlin · Java", (34, 197, 94)), ("RTL عربي", (245, 158, 11))]
 
 

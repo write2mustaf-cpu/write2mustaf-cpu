@@ -8,12 +8,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cardlib import (BLUE, BORDER, CARD, INK, MUTED, PURPLE, VIOLET, canvas, center, chip, font,
                      glow, grad_ellipse, mix, number_chip, ring, rtl, save, soft_card, text_w,
                      vgrad)
+from live_stats import load as load_stats
 
 W, H = 1200, 2500
 M = 44
 
-STATS = [("8", "تطبيقات", PURPLE), ("334", "إصداراً", VIOLET), ("2,677", "تنزيلاً", BLUE),
-         ("9", "مستودعات", (34, 197, 94))]
+S = load_stats()
+STATS = [(str(S["apps"]), "تطبيقات", PURPLE), (str(S["releases"]), "إصداراً", VIOLET),
+         (f"{S['downloads']:,}", "تنزيلاً", BLUE), (str(S["repos"]), "مستودعات", (34, 197, 94))]
 WHY = [("من الفكرة إلى APK", "بناء · توقيع · نشر", PURPLE),
        ("عربية أولاً", "RTL · Material 3", VIOLET),
        ("أدوات APK", "تحليل · حقن · إعادة بناء", BLUE),
@@ -26,10 +28,11 @@ STACK = [("التطوير", ["Android SDK", "Kotlin", "Java", "Gradle"], PURPLE)
          ("الحزم", ["apksigner", "zipalign", "aapt", "smali"], (34, 197, 94)),
          ("الأجهزة", ["ADB", "scrcpy"], (245, 158, 11)),
          ("الأتمتة", ["Actions", "Shell", "Python"], (236, 72, 153))]
-APPS = [("Sketchware-IA", "800", "Java", (168, 85, 247)), ("tahweel-pro", "507", "Smali", (124, 58, 237)),
-        ("ultragit-uploader", "420", "Kotlin", (59, 130, 246)), ("tempmail-pro", "407", "Kotlin", (34, 197, 94)),
-        ("ControlPhone", "302", "C#", (245, 158, 11)), ("app-modifier", "129", "Kotlin", (236, 72, 153)),
-        ("injector-pro", "67", "Kotlin", (20, 184, 166)), ("CodeAssist", "10", "Kotlin", (239, 68, 68))]
+APPS = [(name, f"{S['per_app'][name]['downloads']:,}", lang, accent) for name, lang, accent in [
+    ("Sketchware-IA", "Java", (168, 85, 247)), ("tahweel-pro", "Smali", (124, 58, 237)),
+    ("ultragit-uploader", "Kotlin", (59, 130, 246)), ("tempmail-pro", "Kotlin", (34, 197, 94)),
+    ("ControlPhone", "C#", (245, 158, 11)), ("app-modifier", "Kotlin", (236, 72, 153)),
+    ("injector-pro", "Kotlin", (20, 184, 166)), ("CodeAssist", "Kotlin", (239, 68, 68))]]
 TRUST = [("توقيع رسمي", "كل إصدار موقّع", PURPLE), ("بصمة SHA-256", "تحقّق محلي", VIOLET),
          ("إصدارات مؤرّخة", "سجل كامل", BLUE)]
 

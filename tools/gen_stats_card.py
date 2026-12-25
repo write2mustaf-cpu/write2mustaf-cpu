@@ -1,6 +1,9 @@
 """Renders assets/stats-card.png — a branded stats strip for the profile README."""
-import json, os, urllib.request, datetime
+import json, os, sys, urllib.request, datetime
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from live_stats import load as load_stats
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OWNER = "write2mustaf-cpu"
@@ -25,30 +28,17 @@ def api(path):
 
 
 def collect():
+    """Same numbers as live_stats (the 8 shipped apps) so every surface agrees."""
+    s = load_stats()
     repos = api(f"/users/{OWNER}/repos?per_page=100&type=owner")
-    downloads = releases = stars = 0
-    langs = set()
-    for repo in repos:
-        stars += repo.get("stargazers_count", 0)
-        if repo.get("language"):
-            langs.add(repo["language"])
-        if repo.get("fork"):
-            continue
-        try:
-            rels = api(f"/repos/{OWNER}/{repo['name']}/releases?per_page=100")
-        except Exception:
-            continue
-        releases += len(rels)
-        for rel in rels:
-            for a in rel.get("assets", []):
-                downloads += a.get("download_count", 0)
+    stars = sum(r.get("stargazers_count", 0) for r in repos)
     return {
-        "repos": len([r for r in repos if not r.get("fork")]),
-        "apps": len({r["name"] for r in repos if not r.get("fork")}),
-        "downloads": downloads,
-        "releases": releases,
+        "repos": s["repos"],
+        "apps": s["apps"],
+        "downloads": s["downloads"],
+        "releases": s["releases"],
         "stars": stars,
-        "langs": len(langs),
+        "langs": s["languages"],
     }
 
 
@@ -130,7 +120,8 @@ def main():
         ar("x", 23, False), (124, 136, 162))
 
     out = os.path.join(ROOT, "assets/stats-card.png")
-    img.save(out, optimize=True)
+    img.quantize(colors=256, method=Image.MEDIANCUT, dither=Image.FLOYDSTEINBERG).save(
+        out, optimize=True)
     print(f"stats-card.png -> {s} | {os.path.getsize(out)//1024} KB")
 
 

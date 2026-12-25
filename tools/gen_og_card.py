@@ -6,7 +6,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cardlib import (BLUE, INK, MUTED, PURPLE, VIOLET, canvas, center, chip, font, glow,
                      grad_ellipse, mix, ring, rtl, save, text_w, vgrad)
 
-STATS = [("8", "تطبيقات"), ("334", "إصداراً"), ("2,677", "تنزيلاً"), ("18", "لغة برمجة")]
+from live_stats import load as load_stats
+
+S = load_stats()
+STATS = [(str(S["apps"]), "تطبيقات"), (str(S["releases"]), "إصداراً"),
+         (f"{S['downloads']:,}", "تنزيلاً"), (str(S["languages"]), "لغة برمجة")]
 CHIPS = [("Android", PURPLE), ("Kotlin", VIOLET), ("Java", BLUE), ("Material 3", (34, 197, 94))]
 
 

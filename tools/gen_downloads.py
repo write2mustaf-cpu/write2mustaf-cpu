@@ -1,5 +1,8 @@
 """Generates downloads.html from the latest GitHub release of every featured project."""
-import json, os, urllib.request, html, datetime
+import json, os, sys, urllib.request, html, datetime
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from live_stats import load as load_stats
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OWNER = "write2mustaf-cpu"
@@ -50,6 +53,7 @@ def platform_of(name):
 
 
 rows, total_dl, apps = [], 0, 0
+grand_total = load_stats()["downloads"]
 for slug, emoji, title in REPOS:
     try:
         rel = api(f"/repos/{OWNER}/{slug}/releases/latest")
@@ -160,7 +164,7 @@ page = f'''<!DOCTYPE html>
 
   <div class="stats">
     <div class="stat"><b>{apps}</b><small>تطبيقاً متاحاً</small></div>
-    <div class="stat"><b>{total_dl}</b><small>تنزيلاً في الإصدارات الحالية</small></div>
+    <div class="stat"><b>{grand_total:,}</b><small>تنزيلاً إجمالاً</small></div>
     <div class="stat"><b>3</b><small>منصات: أندرويد · ويندوز · لينكس</small></div>
   </div>
 
@@ -196,4 +200,4 @@ page = f'''<!DOCTYPE html>
 '''
 
 open(os.path.join(ROOT, "downloads.html"), "w", encoding="utf-8").write(page)
-print(f"downloads.html written: {apps} apps, {total_dl} downloads")
+print(f"downloads.html written: {apps} apps, {grand_total:,} downloads total")
