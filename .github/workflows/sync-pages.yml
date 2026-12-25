@@ -38,18 +38,14 @@ jobs:
 
       - name: Regenerate cards
         run: |
-          python3 tools/gen_master_card.py
-          python3 tools/gen_og_card.py
-          python3 tools/gen_about_card.py
-          python3 tools/gen_trust_card.py
-          python3 tools/gen_cta_card.py
-          python3 tools/gen_verify_card.py
-          python3 tools/gen_stack_card.py
-          python3 tools/gen_projects_card.py
-          python3 tools/gen_why_card.py
-          python3 tools/gen_process_card.py
-          python3 tools/gen_services_card.py
-          python3 tools/gen_install_card.py
+          fail=0
+          for g in master_card og_card about_card trust_card cta_card verify_card \
+                   stack_card projects_card why_card process_card services_card install_card; do
+            echo "::group::$g"
+            python3 "tools/gen_$g.py" || { echo "::error::$g failed"; fail=1; }
+            echo "::endgroup::"
+          done
+          exit $fail
 
       - name: Regenerate latest-releases card
         env:

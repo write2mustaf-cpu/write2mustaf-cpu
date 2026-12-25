@@ -5,6 +5,7 @@ import sys
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from live_stats import load as load_stats
 from cardlib import (BLUE, INK, MUTED, PURPLE, VIOLET, canvas, card, chip, font, header, rtl,
                      save)
 
@@ -22,20 +23,29 @@ def api(url):
         return json.load(r)
 
 
+CACHED = {}
+
+
 def stats(repo):
     base = f"https://api.github.com/repos/write2mustaf-cpu/{repo}"
-    releases = api(f"{base}/releases?per_page=100")
-    downloads = sum(a.get("download_count", 0) for r in releases for a in r.get("assets", []))
-    tag = releases[0]["tag_name"] if releases else "-"
-    version = tag if tag.startswith("v") and len(tag) <= 12 else "CI"
+    fallback = CACHED.get(repo, {"downloads": 0})
     try:
+        releases = api(f"{base}/releases?per_page=100")
+        downloads = sum(a.get("download_count", 0) for r in releases for a in r.get("assets", []))
+        tag = releases[0]["tag_name"] if releases else "-"
+        version = tag if tag.startswith("v") and len(tag) <= 12 else "CI"
         language = api(base).get("language") or "Android"
-    except Exception:
-        language = "Android"
+    except Exception as exc:
+        print(f"{repo}: API failed ({exc}); using cached numbers")
+        downloads, version, language = fallback["downloads"], fallback.get("version", "CI"), \
+            fallback.get("language", "Android")
     return {"name": repo, "downloads": downloads, "version": version, "language": language}
 
 
 def main():
+    global CACHED
+    live = load_stats()["per_app"]
+    CACHED = {name: {"downloads": v["downloads"]} for name, v in live.items()}
     data = sorted((stats(r) for r in REPOS), key=lambda x: -x["downloads"])
     W, H = 1200, 640
     img, d = canvas(W, H)

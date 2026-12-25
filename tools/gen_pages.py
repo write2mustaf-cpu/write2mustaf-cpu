@@ -1,4 +1,5 @@
-import json, re, html, urllib.request, os, datetime
+import json
+import time, re, html, urllib.request, os, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://api.github.com"
@@ -24,10 +25,19 @@ def api(path, raw=False):
     }
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
-    req = urllib.request.Request(API + path, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        data = r.read()
-    return data.decode("utf-8", "replace") if raw else json.loads(data)
+    last = None
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(API + path, headers=headers)
+            with urllib.request.urlopen(req, timeout=45) as r:
+                data = r.read()
+            return data.decode("utf-8", "replace") if raw else json.loads(data)
+        except Exception as exc:
+            last = exc
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
+    raise last
 
 
 def clean(t):

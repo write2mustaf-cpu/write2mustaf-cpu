@@ -1,6 +1,8 @@
 """Single source of truth for the profile numbers (GitHub API + on-disk cache)."""
 import json
 import os
+import time
+import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -11,13 +13,22 @@ CACHE = os.path.join(ROOT, "tools/live_stats.json")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 
-def _api(path):
+def _api(path, attempts=4):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "profile-stats"}
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
-    req = urllib.request.Request("https://api.github.com" + path, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    for i in range(attempts):
+        try:
+            req = urllib.request.Request("https://api.github.com" + path, headers=headers)
+            with urllib.request.urlopen(req, timeout=45) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as exc:
+            if exc.code < 500 or i == attempts - 1:
+                raise
+        except Exception:
+            if i == attempts - 1:
+                raise
+        time.sleep(2 ** i)
 
 
 def fetch():
