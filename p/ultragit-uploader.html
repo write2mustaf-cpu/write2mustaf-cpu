@@ -41,6 +41,9 @@
   .feat li b{color:var(--purple-3); flex:none}
   [data-theme="light"] .feat li b{color:#6D28D9}
   .acts{display:flex; gap:12px; flex-wrap:wrap; margin-top:26px}
+  .shot{margin:26px 0 0; border-radius:18px; overflow:hidden; border:1px solid var(--line);
+    background:rgba(255,255,255,.04); box-shadow:0 24px 60px rgba(88,28,235,.22)}
+  .shot img{display:block; width:100%; height:auto}
   .note{color:var(--muted); font-size:13px; margin-top:26px}
 </style>
 </head>
@@ -65,6 +68,8 @@
   </div>
   <p class="sub">Professional Android client for uploading large archives (ZIP/7z/APK/ISO) to GitHub: chunked release assets, real resume, SHA-256 manifests.</p>
   <div class="chips" style="margin-top:18px"><span class="chip">android</span><span class="chip">chunked-upload</span><span class="chip">git-lfs</span><span class="chip">github</span><span class="chip">jetpack-compose</span><span class="chip">kotlin</span><span class="chip">release-assets</span><span class="chip">shizuku</span><span class="chip">upload</span><span class="chip">zip</span></div>
+
+  <figure class="shot"><img src="https://raw.githubusercontent.com/write2mustaf-cpu/ultragit-uploader/HEAD/docs/screenshots/1-dashboard.png" alt="لقطة من ultragit-uploader" loading="lazy" decoding="async" /></figure>
 
   <h2 style="margin-top:34px">✨ أبرز المميزات</h2><ul class="feat"><li><b>◆</b><span>رفع الأرشيفات الكبيرة (ZIP / 7z / APK / ISO) إلى GitHub Releases.</span></li><li><b>◆</b><span>استكمال حقيقي بعد انقطاع الشبكة دون إعادة الرفع من البداية.</span></li><li><b>◆</b><span>رفع مجزّأ متوازٍ مع إعادة محاولة تلقائية واحترام حدود الـ API.</span></li><li><b>◆</b><span>التحقق من سلامة الملف عبر SHA-256 قبل النشر وبعده.</span></li></ul>
 

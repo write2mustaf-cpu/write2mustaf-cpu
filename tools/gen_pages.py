@@ -188,6 +188,33 @@ CURATED = {
 }
 
 
+SHOT_SKIP = ("shields", "badge", "/actions/", "badge.svg", "raw.githubusercontent", "user-images",
+             "camo.", ".svg", "github.com/")
+
+
+def screenshot(slug, readme):
+    """First real image inside the repo README, only if it actually loads."""
+    cands = re.findall(r"!\[[^\]]*\]\(([^)\s]+)", readme)
+    cands += re.findall(r"<img[^>]+src=\"([^\"]+)\"", readme)
+    for path in cands:
+        path = path.strip().strip('"').strip("'")
+        if not path or path.startswith(("http", "//", "data:")):
+            continue
+        if any(bad in path.lower() for bad in SHOT_SKIP):
+            continue
+        url = f"https://raw.githubusercontent.com/{OWNER}/{slug}/HEAD/{path.lstrip('./')}"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "profile-site"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                size = int(r.headers.get("Content-Length") or 0)
+                if (r.status == 200 and r.headers.get("Content-Type", "").startswith("image/")
+                        and 0 < size <= 400 * 1024):
+                    return url
+        except Exception:
+            continue
+    return ""
+
+
 TMPL = """<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -218,6 +245,9 @@ TMPL = """<!DOCTYPE html>
   .feat li b{{color:var(--purple-3); flex:none}}
   [data-theme="light"] .feat li b{{color:#6D28D9}}
   .acts{{display:flex; gap:12px; flex-wrap:wrap; margin-top:26px}}
+  .shot{{margin:26px 0 0; border-radius:18px; overflow:hidden; border:1px solid var(--line);
+    background:rgba(255,255,255,.04); box-shadow:0 24px 60px rgba(88,28,235,.22)}}
+  .shot img{{display:block; width:100%; height:auto}}
   .note{{color:var(--muted); font-size:13px; margin-top:26px}}
 </style>
 </head>
@@ -242,6 +272,8 @@ TMPL = """<!DOCTYPE html>
   </div>
   <p class="sub">{desc}</p>
   <div class="chips" style="margin-top:18px">{topic_chips}</div>
+
+  {shot_block}
 
   {feature_block}
 
@@ -290,6 +322,9 @@ for slug, emoji, tech, blurb in REPOS:
     desc = clean(meta.get("description") or blurb)
     topics = meta.get("topics") or []
     topic_chips = "".join(f'<span class="chip">{html.escape(t)}</span>' for t in topics[:12])
+    shot = screenshot(slug, readme)
+    shot_block = (f'<figure class="shot"><img src="{html.escape(shot)}" alt="لقطة من {html.escape(slug)}" '
+                  f'loading="lazy" decoding="async" /></figure>') if shot else ""
     feature_block = ""
     if feats:
         lis = "".join(f"<li><b>◆</b><span>{f}</span></li>" for f in feats)
@@ -312,11 +347,11 @@ for slug, emoji, tech, blurb in REPOS:
     }, ensure_ascii=False, indent=2) + "</script>"
     page = TMPL.format(jsonld=jsonld, name=html.escape(slug), slug=slug, emoji=emoji, desc=desc,
                        desc_plain=html.escape(re.sub(r"<[^>]+>", "", desc))[:180],
-                       topic_chips=topic_chips, feature_block=feature_block,
+                       topic_chips=topic_chips, feature_block=feature_block, shot_block=shot_block,
                        owner=OWNER, home_btn=home_btn)
     open(f"{ROOT}/p/{slug}.html", "w", encoding="utf-8").write(page)
     cards.append((slug, emoji, tech, blurb, len(feats), bool(home_btn)))
-    print(f"{slug}: features={len(feats)} topics={len(topics)}")
+    print(f"{slug}: features={len(feats)} topics={len(topics)} shot={'yes' if shot else 'no'}")
 
 BASE = "https://write2mustaf-cpu.github.io/write2mustaf-cpu/"
 today = datetime.date.today().isoformat()
