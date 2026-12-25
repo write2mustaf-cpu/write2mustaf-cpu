@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/blob/main/assets/master-card.png">
-  <img src="./assets/master-card.png" alt="مصطفى أبو محمد — مطور تطبيقات أندرويد: 8 تطبيقات · 337 إصداراً · 2,643 تنزيلاً · Kotlin · APK tools · RTL" width="100%" />
+  <img src="./assets/master-card.png" alt="مصطفى أبو محمد — مطور تطبيقات أندرويد: 8 تطبيقات · 337 إصداراً · 2,644 تنزيلاً · Kotlin · APK tools · RTL" width="100%" />
 </a>
 
 <br/><br/>
@@ -60,7 +60,7 @@
 
 <br/>
 
-<img src="./assets/stats-card.png" width="100%" alt="2,643 تنزيلاً · 337 إصداراً منشوراً · 11 مستودعات · 7 لغات برمجية" />
+<img src="./assets/stats-card.png" width="100%" alt="2,644 تنزيلاً · 337 إصداراً منشوراً · 11 مستودعات · 7 لغات برمجية" />
 
 </div>
 
@@ -71,7 +71,7 @@
 <p align="center">
 <a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/8_APPS-7C3AED?style=for-the-badge&logo=android&logoColor=white" alt="8 apps" /></a>
 <a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/334_RELEASES-6D28D9?style=for-the-badge&logo=git&logoColor=white" alt="337 releases" /></a>
-<a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/2,643_DOWNLOADS-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="2,643 downloads" /></a>
+<a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/2,644_DOWNLOADS-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="2,644 downloads" /></a>
 <a href="#-التثبيت-والتحقق"><img src="https://img.shields.io/badge/SHA--256_VERIFIED-16A34A?style=for-the-badge&logo=shield&logoColor=white" alt="SHA-256 verified" /></a>
 </p>
 
@@ -101,7 +101,7 @@
 
 > 👨‍💻 **مطور أندرويد محترف** | أصنع تطبيقات قوية وأدوات ذكية 🤖 بواجهات عربية أنيقة ✨ أحوّل فكرتك إلى تطبيق حقيقي 🚀📱
 
-<img src="./assets/about-card.png" alt="مصطفى أبو محمد — مطور تطبيقات أندرويد · 8 تطبيقات · 337 إصداراً · 2,643 تنزيلاً" width="100%" />
+<img src="./assets/about-card.png" alt="مصطفى أبو محمد — مطور تطبيقات أندرويد · 8 تطبيقات · 337 إصداراً · 2,644 تنزيلاً" width="100%" />
 
 </div>
 
@@ -483,7 +483,7 @@ shasum -a 256 app.apk
 
 I design and ship production Android apps end to end: Kotlin/Java, Material 3, real RTL layout (designed in Arabic, not translated into it), signed release APKs, and automated releases on GitHub. My tools focus on APK workflows — cloning, re-signing, and injecting into apps you own.
 
-- **Shipped:** 8 apps · 337 releases · 2,643 downloads — every one a signed APK, published with release notes
+- **Shipped:** 8 apps · 337 releases · 2,644 downloads — every one a signed APK, published with release notes
 - **Stack:** Kotlin · Java · Android SDK · Material 3 · Compose · Room/SQLite · OkHttp/REST · GitHub Actions
 - **APK tooling:** [app-modifier](https://github.com/write2mustaf-cpu/app-modifier) (clone + re-sign) · [injector-pro](https://github.com/write2mustaf-cpu/injector-pro) (inject, rebuild, re-sign) · [ultragit-uploader](https://github.com/write2mustaf-cpu/ultragit-uploader) (resumable large uploads)
 - **Selected work:** [Sketchware-IA](https://github.com/write2mustaf-cpu/Sketchware-IA) (on-device Android IDE) · [tahweel-pro](https://github.com/write2mustaf-cpu/tahweel-pro) (telecom) · [ControlPhone](https://github.com/write2mustaf-cpu/ControlPhone) (multi-device control) · [tempmail-pro](https://github.com/write2mustaf-cpu/tempmail-pro) (temp mail)
