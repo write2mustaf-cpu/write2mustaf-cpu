@@ -69,8 +69,7 @@
 
 > 👨‍💻 **مطور أندرويد محترف** | أصنع تطبيقات قوية وأدوات ذكية 🤖 بواجهات عربية أنيقة ✨ أحوّل فكرتك إلى تطبيق حقيقي 🚀📱
 
-أبني تطبيقات أندرويد أصلية (Native) من الصفر حتى النشر: من التخطيط والتصميم، إلى كتابة الكود بلغة **Kotlin / Java**، ثم البناء والتوقيع وإصدار ملف APK جاهز للتثبيت.
-كل تطبيقاتي **عربية أولاً**: واجهات RTL نظيفة، خطوط مريحة، وتصميم Material 3 حديث.
+<img src="./assets/about-card.png" alt="مصطفى أبو محمد — مطور تطبيقات أندرويد · 8 تطبيقات · 334 إصداراً · 2,677 تنزيلاً" width="100%" />
 
 </div>
 
@@ -111,21 +110,13 @@
 
 ## 🔗 روابطي
 
-<a href="https://t.me/SourceForging">
-  <img src="https://img.shields.io/badge/Updates-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="التحديثات" />
-</a>
-<a href="https://t.me/+SiOMr4JAU8thZDFk">
-  <img src="https://img.shields.io/badge/Channel-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="القناة" />
-</a>
-<a href="https://t.me/+ZXt8aHvs5ok2ZjM0">
-  <img src="https://img.shields.io/badge/Support-1E88E5?style=for-the-badge&logo=telegram&logoColor=white" alt="الدعم والتواصل" />
-</a>
-<a href="https://www.facebook.com/share/1DuqpyXuTa/">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="فيسبوك" />
-</a>
-<a href="mailto:mwings740@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="البريد" />
-</a>
+<a href="https://t.me/SourceForging"><img src="https://img.shields.io/badge/%F0%9F%93%A2_Updates-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Updates" /></a>
+<a href="https://t.me/+SiOMr4JAU8thZDFk"><img src="https://img.shields.io/badge/%F0%9F%93%A3_Channel-1E88E5?style=for-the-badge&logo=telegram&logoColor=white" alt="Channel" /></a>
+<a href="https://t.me/+ZXt8aHvs5ok2ZjM0"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Support-7C3AED?style=for-the-badge&logo=telegram&logoColor=white" alt="Support" /></a>
+<br/>
+<a href="https://www.facebook.com/share/1DuqpyXuTa/"><img src="https://img.shields.io/badge/%F0%9F%91%8D_Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="mailto:mwings740@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://write2mustaf-cpu.github.io/write2mustaf-cpu/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Website-0B1026?style=for-the-badge&logo=googlechrome&logoColor=C084FC" alt="Website" /></a>
 
 </div>
 
@@ -302,9 +293,7 @@
 
 ## 🔐 الثقة والشفافية
 
-- **كل إصدار أندرويد مرفق بملف تحقّق `SHA-256`** — يمكنك التأكد أن الملف لم يُعدّل قبل تثبيته.
-- **إصدارات مرقّمة ومؤرّخة** على صفحة Releases، مع وصف ما تغيّر في كل نسخة.
-- **الكود والتاريخ ظاهران على GitHub** — تستطيع مراجعة الالتزامات والإصدارات بنفسك.
+<img src="./assets/trust-card.png" alt="الثقة: توقيع رسمي · بصمة SHA-256 · إصدارات مؤرّخة" width="100%" />
 
 </div>
 
@@ -473,14 +462,11 @@ I design and ship production Android apps end to end: Kotlin/Java, Material 3, r
 
 ## 📬 تواصل معي
 
-هل لديك فكرة تطبيق؟ أو تريد أدوات خاصة بعملك؟
+<img src="./assets/cta-card.png" alt="حوّل فكرتك إلى تطبيق — اطلب تطبيقك الآن" width="100%" />
 
-- 📧 **البريد العام:** [mwings740@gmail.com](mailto:mwings740@gmail.com)
-- 💬 **الدعم والتواصل:** [انضم إلى المجموعة](https://t.me/+ZXt8aHvs5ok2ZjM0)
-- 📢 **تابع التحديثات:** [قناة التحديثات](https://t.me/SourceForging)
-- 👍 **فيسبوك:** [صفحتي](https://www.facebook.com/share/1DuqpyXuTa/)
-
-> **حوّل فكرتك إلى تطبيق حقيقي** — أرسل التفاصيل، وسأخبرك بالخطوات والوقت المتوقع. 🚀
+<a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml"><img src="https://img.shields.io/badge/%F0%9F%93%A9_Request_now-7C3AED?style=for-the-badge" alt="Request now" /></a>
+<a href="https://t.me/+ZXt8aHvs5ok2ZjM0"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:mwings740@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
