@@ -55,7 +55,19 @@
 <a href="#-التثبيت-والتحقق"><img src="https://img.shields.io/badge/SHA--256_VERIFIED-16A34A?style=for-the-badge&logo=shield&logoColor=white" alt="SHA-256 verified" /></a>
 </p>
 
-**المحتويات:**
+<p align="center">
+<a href="#-من-أنا"><img src="https://img.shields.io/badge/About-7C3AED?style=for-the-badge" alt="About" /></a>
+<a href="#-لماذا-أنا"><img src="https://img.shields.io/badge/Why_me-6D28D9?style=for-the-badge" alt="Why me" /></a>
+<a href="#-كيف-نعمل-معاً"><img src="https://img.shields.io/badge/Process-5B21B6?style=for-the-badge" alt="Process" /></a>
+<a href="#-التقنيات-التي-أعمل-بها"><img src="https://img.shields.io/badge/Stack-4C1D95?style=for-the-badge" alt="Stack" /></a>
+<a href="#-مشاريع-مختارة"><img src="https://img.shields.io/badge/Projects-3B82F6?style=for-the-badge" alt="Projects" /></a>
+<br/>
+<a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/Gallery-2563EB?style=for-the-badge" alt="Gallery" /></a>
+<a href="#-التثبيت-والتحقق"><img src="https://img.shields.io/badge/Install-16A34A?style=for-the-badge" alt="Install" /></a>
+<a href="#-أسئلة-سريعة"><img src="https://img.shields.io/badge/FAQ-F59E0B?style=for-the-badge" alt="FAQ" /></a>
+<a href="#-in-english"><img src="https://img.shields.io/badge/English-0B1026?style=for-the-badge" alt="English" /></a>
+<a href="#-تواصل-معي"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge" alt="Contact" /></a>
+</p>
 [من أنا](#-من-أنا) · [لماذا أنا](#-لماذا-أنا) · [كيف نعمل](#-كيف-نعمل-معاً) · [روابطي](#-روابطي) · [التقنيات](#-التقنيات-التي-أعمل-بها) · [بأدلة](#-مهارات-بأدلة) · [المشاريع](#-مشاريع-مختارة) · [المعرض](#-معرض-المشاريع) · [اختر تطبيقك](#-أي-تطبيق-يناسبك) · [الثقة](#-الثقة-والشفافية) · [الخدمات](#-ماذا-أستطيع-أن-أبني-لك) · [التثبيت](#-التثبيت-والتحقق) · [أسئلة](#-أسئلة-سريعة) · [ساهم](#-ساهم-وادعم) · [English](#-in-english) · [الإحصائيات](#-إحصائياتي-على-github) · [تواصل](#-تواصل-معي)
 
 </div>
@@ -325,9 +337,12 @@
 
 ## 📲 التثبيت والتحقق
 
-كل تطبيقاتي تُوزّع كملفات APK مباشرة من صفحة Releases — بلا متجر ولا حساب.
-
 <img src="./assets/install-steps.png" alt="التثبيت في ثلاث خطوات: نزّل ملف APK، افتح الملف، اسمح بالتثبيت" width="100%" />
+
+<img src="./assets/verify-card.png" alt="تحقّق من البصمة: Get-FileHash على ويندوز و sha256sum على لينكس" width="100%" />
+
+<details>
+<summary><b>الأسئلة الشائعة والأوامر</b></summary>
 
 | السؤال | الجواب |
 |:---|:---|
@@ -353,6 +368,8 @@ shasum -a 256 app.apk
 ```
 
 > ملاحظة دقيقة: كل إصدارات تطبيقات **أندرويد** الحالية تُرفق بصمة SHA-256. **ControlPhone** (نسخة سطح المكتب) لا تُرفق بصمة بعد — تحقّقت من ذلك في صفحة إصدارات كل تطبيق.
+
+</details>
 
 </div>
 
