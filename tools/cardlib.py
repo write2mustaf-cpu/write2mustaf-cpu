@@ -72,8 +72,10 @@ def number_chip(d, cx, cy, n, filled=False):
     center(d, cx, cy - 17, str(n), font(30), INK, rtl_text=False)
 
 
-def save(img, name):
+def save(img, name, quantize=False):
     out = os.path.join(ROOT, "assets", name)
+    if quantize:
+        img = img.quantize(colors=256, method=Image.MEDIANCUT, dither=Image.FLOYDSTEINBERG)
     img.save(out, optimize=True)
     print(f"{name} {img.size} {os.path.getsize(out)//1024} KB")
     return out
@@ -96,3 +98,52 @@ def chip(d, x_right, y, text, accent=PURPLE, h=38, pad=16, size=19):
     d.ellipse([x_right - w + 10, y + h / 2 - 3, x_right - w + 16, y + h / 2 + 3], fill=accent)
     rtl(d, x_right - pad + 2, y + 9, text, f, INK)
     return w
+
+
+def vgrad(size, c1, c2):
+    """Vertical gradient image."""
+    w, h = int(size[0]), int(size[1])
+    g = Image.new("RGB", (1, h))
+    gd = ImageDraw.Draw(g)
+    for y in range(h):
+        t = y / max(h - 1, 1)
+        gd.point((0, y), tuple(int(c1[i] + (c2[i] - c1[i]) * t) for i in range(3)))
+    return g.resize((w, h))
+
+
+def mix(c1, c2, t):
+    return tuple(int(c1[i] + (c2[i] - c1[i]) * t) for i in range(3))
+
+
+def soft_card(img, d, box, accent, radius=18, tint=0.26, bar=True):
+    """Card with a top-down accent-tinted gradient and a hairline border."""
+    x0, y0, x1, y1 = [int(v) for v in box]
+    w, h = x1 - x0, y1 - y0
+    mask = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, w - 1, h - 1], radius=radius, fill=255)
+    top = mix(CARD, accent, tint)
+    grad = vgrad((w, h), top, mix(CARD, (8, 8, 22), 0.35))
+    img.paste(grad, (x0, y0), mask)
+    d.rounded_rectangle([x0, y0, x1, y1], radius=radius, outline=mix(BORDER, accent, 0.45), width=1)
+    if bar:
+        d.rounded_rectangle([x0 + 1, y0 + 1, x1 - 1, y0 + 4], radius=2, fill=accent)
+
+
+def glow(img, cx, cy, r, color, strength=0.55):
+    layer = Image.new("RGB", img.size, (0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    ld.ellipse([cx - r, cy - r, cx + r, cy + r], fill=color)
+    layer = layer.filter(ImageFilter.GaussianBlur(r / 2.2))
+    mask = layer.convert("L").point(lambda v: int(v * strength))
+    img.paste(layer, (0, 0), mask)
+
+
+def ring(d, cx, cy, r, color, width=3):
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=color, width=width)
+
+
+def grad_ellipse(img, box, c1, c2):
+    w, h = int(box[2] - box[0]), int(box[3] - box[1])
+    mask = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(mask).ellipse([0, 0, w - 1, h - 1], fill=255)
+    img.paste(vgrad((w, h), c1, c2), (int(box[0]), int(box[1])), mask)
