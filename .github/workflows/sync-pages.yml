@@ -36,6 +36,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/sync_numbers.py
 
+      - name: Refresh the screenshot gallery
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/gen_gallery.py
+
       - name: Regenerate cards
         run: |
           fail=0

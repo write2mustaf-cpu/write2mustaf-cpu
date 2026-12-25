@@ -186,6 +186,29 @@
 
 ---
 
+<!-- ============ لقطات حقيقية ============ -->
+<div dir="rtl" align="right">
+
+## 📱 لقطات حقيقية من التطبيقات
+
+صور مأخوذة من داخل المستودعات نفسها — لا رسوم تخيّلية.
+
+<details>
+<summary><b>افتح معرض اللقطات</b></summary>
+
+<!-- gallery:start -->
+<table>
+<tr><td align="center" width="50%"><a href="https://github.com/write2mustaf-cpu/Sketchware-IA"><img src="https://raw.githubusercontent.com/write2mustaf-cpu/Sketchware-IA/HEAD/screenshots/activity_create_app_from_url.png" width="440" alt="Sketchware-IA"></a><br><sub><b>Sketchware-IA</b></sub></td><td align="center" width="50%"><a href="https://github.com/write2mustaf-cpu/ControlPhone"><img src="https://raw.githubusercontent.com/write2mustaf-cpu/ControlPhone/HEAD/docs/screenshot-grid.jpg" width="440" alt="ControlPhone"></a><br><sub><b>ControlPhone</b></sub></td></tr>
+<tr><td align="center" width="50%"><a href="https://github.com/write2mustaf-cpu/tahweel-pro"><img src="https://raw.githubusercontent.com/write2mustaf-cpu/tahweel-pro/HEAD/assets/branding/banner-ar.png" width="440" alt="tahweel-pro"></a><br><sub><b>tahweel-pro</b></sub></td><td align="center" width="50%"><a href="https://github.com/write2mustaf-cpu/ultragit-uploader"><img src="https://raw.githubusercontent.com/write2mustaf-cpu/ultragit-uploader/HEAD/docs/screenshots/1-dashboard.png" width="440" alt="ultragit-uploader"></a><br><sub><b>ultragit-uploader</b></sub></td></tr>
+<tr><td align="center" width="50%"><a href="https://github.com/write2mustaf-cpu/tempmail-pro"><img src="https://raw.githubusercontent.com/write2mustaf-cpu/tempmail-pro/HEAD/assets/banner.png" width="440" alt="tempmail-pro"></a><br><sub><b>tempmail-pro</b></sub></td><td align="center" width="50%"><a href="https://github.com/write2mustaf-cpu/injector-pro"><img src="https://raw.githubusercontent.com/write2mustaf-cpu/injector-pro/HEAD/docs/brand/banner.png" width="440" alt="injector-pro"></a><br><sub><b>injector-pro</b></sub></td></tr>
+<tr><td align="center" width="50%"><a href="https://github.com/write2mustaf-cpu/CodeAssist"><img src="https://raw.githubusercontent.com/write2mustaf-cpu/CodeAssist/HEAD/docs/assets/screen-01-hero.png" width="440" alt="CodeAssist"></a><br><sub><b>CodeAssist</b></sub></td></tr>
+</table>
+<!-- gallery:end -->
+
+</details>
+
+</div>
+
 <!-- ============ مهارات بأدلة ============ -->
 <div dir="rtl" align="right">
 
