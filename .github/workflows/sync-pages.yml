@@ -33,6 +33,7 @@ jobs:
 
       - name: Regenerate cards
         run: |
+          python3 tools/gen_master_card.py
           python3 tools/gen_about_card.py
           python3 tools/gen_trust_card.py
           python3 tools/gen_cta_card.py
@@ -63,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain p brand.html downloads.html sitemap.xml assets/stats-card.png assets/latest-card.png assets/social-preview.png assets/install-steps.png assets/stack-card.png assets/about-card.png assets/trust-card.png assets/cta-card.png assets/verify-card.png assets/projects-card.png assets/why-card.png assets/process-card.png assets/services-card.png)" ]; then
+          if [ -n "$(git status --porcelain p brand.html downloads.html sitemap.xml assets/stats-card.png assets/latest-card.png assets/social-preview.png assets/install-steps.png assets/stack-card.png assets/master-card.png assets/about-card.png assets/trust-card.png assets/cta-card.png assets/verify-card.png assets/projects-card.png assets/why-card.png assets/process-card.png assets/services-card.png)" ]; then
             git add p brand.html downloads.html sitemap.xml assets/stats-card.png assets/latest-card.png
             git commit -m "chore(pages): sync project pages from repositories"
             git push

@@ -1,5 +1,25 @@
 <div align="center">
 
+<a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/blob/main/assets/master-card.png">
+  <img src="./assets/master-card.png" alt="مصطفى أبو محمد — مطور تطبيقات أندرويد: 8 تطبيقات · 334 إصداراً · 2,677 تنزيلاً · Kotlin · APK tools · RTL" width="100%" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/write2mustaf-cpu/write2mustaf-cpu/issues/new?template=app-request.yml"><img src="https://img.shields.io/badge/%F0%9F%93%A9_Request_an_app-7C3AED?style=for-the-badge" alt="Request an app" /></a>
+<a href="#-معرض-المشاريع"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_Gallery-0B1026?style=for-the-badge&logo=github&logoColor=C084FC" alt="Gallery" /></a>
+<a href="https://t.me/+ZXt8aHvs5ok2ZjM0"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:mwings740@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
+
+---
+
+<details>
+<summary><b>كل الأقسام والتفاصيل</b></summary>
+
+<div align="center">
+
 <picture>
   <source srcset="./assets/banner.webp" type="image/webp" />
   <img src="./assets/banner.png" alt="مصطفى أبو محمد — مطور تطبيقات أندرويد" width="100%" />
@@ -505,3 +525,6 @@ I design and ship production Android apps end to end: Kotlin/Java, Material 3, r
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:8B5CF6,100:A855F7&height=110&section=footer" alt="footer" width="100%" />
 
 </div>
+
+
+</details>
