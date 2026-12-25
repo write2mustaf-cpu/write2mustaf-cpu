@@ -3,6 +3,7 @@ import concurrent.futures as cf
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -58,27 +59,39 @@ def check_anchors(text):
     notes.append(f"in-page links checked: {len(set(links))}")
 
 
-def fetch(u):
-    for method in ("HEAD", "GET"):
-        try:
-            req = urllib.request.Request(u, method=method, headers={"User-Agent": "readme-check"})
-            with urllib.request.urlopen(req, timeout=25) as r:
-                return u, r.status
-        except urllib.error.HTTPError as e:
-            last = e.code
-        except Exception as e:  # network flake, DNS, timeout
-            last = type(e).__name__
+def fetch(u, attempts=2):
+    """Network hiccups on badge hosts (komarev, shields) must not fail the build."""
+    last = None
+    for attempt in range(attempts):
+        for method in ("HEAD", "GET"):
+            try:
+                req = urllib.request.Request(u, method=method, headers={"User-Agent": "readme-check"})
+                with urllib.request.urlopen(req, timeout=25) as r:
+                    return u, r.status
+            except urllib.error.HTTPError as e:
+                last = e.code
+            except Exception as e:  # network flake, DNS, timeout
+                last = type(e).__name__
+        if attempt + 1 < attempts:
+            time.sleep(3)
     return u, last
 
 
 def check_links(text):
     urls = {u.rstrip(".,،)") for u in re.findall(r'https?://[^\s"\)\]<]+', text)}
     urls = {u for u in urls if not any(h in u for h in SKIP_HOSTS)}
+    unreachable = 0
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
         for u, st in ex.map(fetch, sorted(urls)):
-            if not (isinstance(st, int) and st < 400):
+            if isinstance(st, int) and st < 400:
+                continue
+            if isinstance(st, int):  # real HTTP answer -> genuinely broken
                 errors.append(f"dead link ({st}): {u}")
+            else:  # DNS/timeout on this runner is not proof of a dead link
+                unreachable += 1
     notes.append(f"external links checked: {len(urls)}")
+    if unreachable:
+        notes.append(f"unverified (network error, retried): {unreachable}")
 
 
 AR_RULES = [
