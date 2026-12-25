@@ -43,7 +43,8 @@
   .acts{display:flex; gap:12px; flex-wrap:wrap; margin-top:26px}
   .shot{margin:26px 0 0; border-radius:18px; overflow:hidden; border:1px solid var(--line);
     background:rgba(255,255,255,.04); box-shadow:0 24px 60px rgba(88,28,235,.22)}
-  .shot img{display:block; width:100%; height:auto}
+  .shot img{display:block; width:100%; height:auto; max-height:min(58vh,520px); object-fit:cover;
+    object-position:center top}
   .note{color:var(--muted); font-size:13px; margin-top:26px}
 </style>
 </head>
