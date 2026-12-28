@@ -1,6 +1,6 @@
 {
  "apps": 8,
- "downloads": 2769,
+ "downloads": 2798,
  "languages": 19,
  "per_app": {
   "CodeAssist": {
@@ -12,11 +12,11 @@
    "releases": 43
   },
   "Sketchware-IA": {
-   "downloads": 815,
+   "downloads": 819,
    "releases": 100
   },
   "app-modifier": {
-   "downloads": 131,
+   "downloads": 132,
    "releases": 33
   },
   "injector-pro": {
@@ -28,14 +28,14 @@
    "releases": 17
   },
   "tempmail-pro": {
-   "downloads": 497,
-   "releases": 82
+   "downloads": 517,
+   "releases": 83
   },
   "ultragit-uploader": {
-   "downloads": 420,
+   "downloads": 424,
    "releases": 48
   }
  },
- "releases": 350,
+ "releases": 351,
  "repos": 12
 }
