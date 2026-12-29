@@ -1,6 +1,6 @@
 {
  "apps": 8,
- "downloads": 2798,
+ "downloads": 2810,
  "languages": 19,
  "per_app": {
   "CodeAssist": {
@@ -12,7 +12,7 @@
    "releases": 43
   },
   "Sketchware-IA": {
-   "downloads": 819,
+   "downloads": 828,
    "releases": 100
   },
   "app-modifier": {
@@ -24,11 +24,11 @@
    "releases": 25
   },
   "tahweel-pro": {
-   "downloads": 507,
+   "downloads": 509,
    "releases": 17
   },
   "tempmail-pro": {
-   "downloads": 517,
+   "downloads": 518,
    "releases": 83
   },
   "ultragit-uploader": {
@@ -37,5 +37,5 @@
   }
  },
  "releases": 351,
- "repos": 12
+ "repos": 13
 }
