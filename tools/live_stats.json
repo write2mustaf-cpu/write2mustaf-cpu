@@ -1,6 +1,6 @@
 {
  "apps": 8,
- "downloads": 2810,
+ "downloads": 2815,
  "languages": 19,
  "per_app": {
   "CodeAssist": {
@@ -12,7 +12,7 @@
    "releases": 43
   },
   "Sketchware-IA": {
-   "downloads": 828,
+   "downloads": 831,
    "releases": 100
   },
   "app-modifier": {
@@ -24,7 +24,7 @@
    "releases": 25
   },
   "tahweel-pro": {
-   "downloads": 509,
+   "downloads": 511,
    "releases": 17
   },
   "tempmail-pro": {
