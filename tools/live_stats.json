@@ -1,10 +1,10 @@
 {
  "apps": 8,
- "downloads": 2815,
+ "downloads": 2827,
  "languages": 19,
  "per_app": {
   "CodeAssist": {
-   "downloads": 10,
+   "downloads": 12,
    "releases": 2
   },
   "ControlPhone": {
@@ -12,7 +12,7 @@
    "releases": 43
   },
   "Sketchware-IA": {
-   "downloads": 831,
+   "downloads": 833,
    "releases": 100
   },
   "app-modifier": {
@@ -20,22 +20,22 @@
    "releases": 33
   },
   "injector-pro": {
-   "downloads": 84,
+   "downloads": 85,
    "releases": 25
   },
   "tahweel-pro": {
-   "downloads": 511,
+   "downloads": 512,
    "releases": 17
   },
   "tempmail-pro": {
-   "downloads": 518,
+   "downloads": 521,
    "releases": 83
   },
   "ultragit-uploader": {
-   "downloads": 424,
+   "downloads": 427,
    "releases": 48
   }
  },
  "releases": 351,
- "repos": 13
+ "repos": 14
 }
